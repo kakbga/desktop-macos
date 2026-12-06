@@ -105,6 +105,8 @@ dist/
 
 生成器会输出本次匹配的文案数、替换处数和待审核候选数，详细结果见包内的 `translation-report.json`。
 
+下载脚本默认从 GitHub 获取官方安装包；如果本机已有官方 zip，放到 `work/upstream/版本号/GitHub.Desktop-arm64.zip` 和 `GitHub.Desktop-x64.zip`，大小匹配时会跳过下载。需要代理时设置 `HTTPS_PROXY`，Windows 下也会自动读取系统代理设置。
+
 ## 审核和补充翻译
 
 包内的 `pending-ui-strings.json` 是待审核候选清单。macOS 版与 Windows 版共用一份词典 `locales/zh-CN.json`，但两个平台的菜单、右键菜单和部分对话框文案不同，因此 mac 上会有一批 Windows 版没有的候选，例如：
