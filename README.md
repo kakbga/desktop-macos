@@ -1,8 +1,24 @@
 # GitHub Desktop macOS 简体中文汉化工具
 
+[![GitHub Desktop 3.7.2](https://img.shields.io/badge/GitHub_Desktop-3.7.2-blue)](https://github.com/kakbga/desktop-macos/releases/tag/desktop-3.7.2-zh-CN)
+
 本仓库提供 macOS 版 GitHub Desktop 的简体中文词典、汉化包生成工具，以及可直接安装的汉化补丁。
 
 汉化对象是程序包内的 `resources/app/main.js` 和 `resources/app/renderer.js`，由脚本按 source map 精确替换界面文案，并在替换后校验程序结构不变。崩溃页面 `crash.js` 不在处理范围内。
+
+## 汉化统计
+
+<!-- localization-stats:start -->
+| 项目 | 数量 |
+| --- | ---: |
+| 匹配的不同文案 | 1962 条 |
+| 实际文本替换 | 2518 处 |
+| 待审核候选 | 141 条 |
+| 目标版本 | 3.7.2 |
+| 支持架构 | arm64 / x64 |
+<!-- localization-stats:end -->
+
+统计数据由 GitHub Actions 从对应版本的翻译报告同步。待审核候选大多是错误提示、日志、代码片段、产品名或快捷键，不代表界面上漏翻的完整文案。
 
 ## 两个架构
 
@@ -30,15 +46,40 @@ APP_PATH="$HOME/Applications/GitHub Desktop.app" ./install.sh
 
 没有写入权限时用 `sudo bash install.sh`。
 
+## 历史版本
+
+<!-- localization-history:start -->
+| GitHub Desktop 版本 | 下载 |
+| --- | --- |
+| 3.7.2（最新） | [arm64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.2-zh-CN/GitHubDesktop-3.7.2-zh-CN-macos-arm64.zip) / [x64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.2-zh-CN/GitHubDesktop-3.7.2-zh-CN-macos-x64.zip) |
+| 3.7.1 | [arm64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.1-zh-CN/GitHubDesktop-3.7.1-zh-CN-macos-arm64.zip) / [x64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.1-zh-CN/GitHubDesktop-3.7.1-zh-CN-macos-x64.zip) |
+<!-- localization-history:end -->
+
 ## 签名与自动更新
 
 macOS 的 `.app` 经过签名和公证。替换其中的 JavaScript 文件会让签名失效，安装脚本会在最后尝试 ad-hoc 重新签名（`codesign --force --deep --sign -`）；如果失败，程序通常仍可启动，必要时在终端手动执行该命令。
 
 GitHub Desktop 的自动更新会整体替换 `.app`，汉化随之失效。更新到新版本后，需要等待对应版本的汉化包再安装；旧包会因为版本或哈希不匹配而拒绝安装。
 
+## 自动构建
+
+GitHub Actions 每天北京时间 8:00 检查 GitHub Desktop 官方最新稳定版，发现新版本时下载官方 macOS 安装包，生成 arm64 和 x64 两个汉化包并发布到 Releases；当前版本已有对应 Release 时跳过。手动运行工作流时可勾选 `force`，强制重建并更新同一版本的 Release。
+
+工作流在 macOS runner 上执行 `generate-latest.sh`：`scripts/download-latest.cjs` 下载官方两个架构的 zip，只解出 `Contents/Resources/app`，生成后打包成 `GitHubDesktop-版本号-zh-CN-macos-架构.zip`，最后用 `scripts/update-stats.cjs` 同步本文件的统计和历史版本。
+
+[查看 Actions 运行记录](https://github.com/kakbga/desktop-macos/actions/workflows/update-language-pack.yml) · [查看 Releases](https://github.com/kakbga/desktop-macos/releases)
+
 ## 本地构建
 
 需要 Node.js 22 或更高版本，建议在 macOS 上执行（打包用到 `ditto`）。
+
+用官方最新版一键生成两个架构：
+
+```bash
+./generate-latest.sh
+```
+
+也可以使用本机已安装的 GitHub Desktop 生成单个架构：
 
 ```bash
 ./generate.sh --app "/Applications/GitHub Desktop.app" --arch arm64
@@ -52,7 +93,7 @@ GitHub Desktop 的自动更新会整体替换 `.app`，汉化随之失效。更�
 node scripts/generate.cjs --app "/Applications/GitHub Desktop.app" --arch arm64
 ```
 
-`--app` 可以指向 `GitHub Desktop.app`、`Contents/Resources/app` 或解压出来的 `app-x.y.z` 目录。不传 `--arch` 时会根据 `renderer.js` 里的更新源地址自动判断。
+`--app` 可以指向 `GitHub Desktop.app`、`Contents/Resources/app` 或解压出来的 `app-x.y.z` 目录。不传 `--arch` 时会读取原生模块的 Mach-O 头自动判断架构。
 
 成功后产物位于：
 
