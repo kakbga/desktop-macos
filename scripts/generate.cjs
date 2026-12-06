@@ -226,6 +226,8 @@ function generate({ app, output, arch, dictionaryPath = path.join(projectRoot, '
     const target = path.join(destination, relative)
     fs.mkdirSync(path.dirname(target), { recursive: true })
     fs.writeFileSync(target, content)
+    // 安装脚本需要在 macOS 上可直接执行。
+    if (relative.endsWith('.sh') || relative.endsWith('.command')) fs.chmodSync(target, 0o755)
   }
   console.log(`已生成 ${destination}`)
   console.log(`架构 ${resolvedArch}；匹配 ${unique} 条文案，替换 ${occurrences} 处；待审核候选 ${report.pendingCandidates.length} 条。`)
