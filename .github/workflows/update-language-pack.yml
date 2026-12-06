@@ -33,29 +33,29 @@ jobs:
         run: |
           set -euo pipefail
           tag="$(gh api repos/desktop/desktop/releases/latest --jq .tag_name)"
-          if [[ ! "$tag" =~ ^(release-)?([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
-            echo "无法从官方 tag 识别版本：$tag" >&2
+          if [[ ! "${tag}" =~ ^(release-)?([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
+            echo "无法从官方 tag 识别版本：${tag}" >&2
             exit 1
           fi
           version="${BASH_REMATCH[2]}"
-          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "version=${version}" >> "${GITHUB_OUTPUT}"
 
-          if gh release view "desktop-$version-zh-CN" --repo "$REPOSITORY" >/dev/null 2>&1; then
+          if gh release view "desktop-${version}-zh-CN" --repo "${REPOSITORY}" >/dev/null 2>&1; then
             exists=true
           else
             exists=false
           fi
           if [[ "${FORCE}" == "true" ]]; then
             skip=false
-            echo "已启用强制生成：GitHub Desktop $version"
-          elif [[ "$exists" == "true" ]]; then
+            echo "已启用强制生成：GitHub Desktop ${version}"
+          elif [[ "${exists}" == "true" ]]; then
             skip=true
-            echo "GitHub Desktop $version 已有对应 Release，跳过生成"
+            echo "GitHub Desktop ${version} 已有对应 Release，跳过生成"
           else
             skip=false
-            echo "发现尚未发布的 GitHub Desktop $version，将开始生成"
+            echo "发现尚未发布的 GitHub Desktop ${version}，将开始生成"
           fi
-          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+          echo "skip=${skip}" >> "${GITHUB_OUTPUT}"
 
       - uses: actions/checkout@v7
 
@@ -88,22 +88,22 @@ jobs:
           VERSION: ${{ steps.version-check.outputs.version }}
         run: |
           set -euo pipefail
-          tag="desktop-$VERSION-zh-CN"
-          arm64="dist/GitHubDesktop-$VERSION-zh-CN-macos-arm64.zip"
-          x64="dist/GitHubDesktop-$VERSION-zh-CN-macos-x64.zip"
-          for file in "$arm64" "$x64"; do
-            if [ ! -f "$file" ]; then
-              echo "找不到生成的压缩包：$file" >&2
+          tag="desktop-${VERSION}-zh-CN"
+          arm64="dist/GitHubDesktop-${VERSION}-zh-CN-macos-arm64.zip"
+          x64="dist/GitHubDesktop-${VERSION}-zh-CN-macos-x64.zip"
+          for file in "${arm64}" "${x64}"; do
+            if [ ! -f "${file}" ]; then
+              echo "找不到生成的压缩包：${file}" >&2
               exit 1
             fi
           done
 
-          notes="适用于 GitHub Desktop $VERSION 的 macOS 简体中文包。下载对应架构的 ZIP 后解压，双击 install.command 安装。"
-          if gh release view "$tag" --repo "$REPOSITORY" >/dev/null 2>&1; then
-            gh release edit "$tag" --repo "$REPOSITORY" --title "GitHub Desktop $VERSION 简体中文包（macOS）" --notes "$notes"
-            gh release upload "$tag" "$arm64" "$x64" --repo "$REPOSITORY" --clobber
+          notes="适用于 GitHub Desktop ${VERSION} 的 macOS 简体中文包。下载对应架构的 ZIP 后解压，双击 install.command 安装。"
+          if gh release view "${tag}" --repo "${REPOSITORY}" >/dev/null 2>&1; then
+            gh release edit "${tag}" --repo "${REPOSITORY}" --title "GitHub Desktop ${VERSION} 简体中文包（macOS）" --notes "${notes}"
+            gh release upload "${tag}" "${arm64}" "${x64}" --repo "${REPOSITORY}" --clobber
           else
-            gh release create "$tag" "$arm64" "$x64" --repo "$REPOSITORY" --title "GitHub Desktop $VERSION 简体中文包（macOS）" --notes "$notes"
+            gh release create "${tag}" "${arm64}" "${x64}" --repo "${REPOSITORY}" --title "GitHub Desktop ${VERSION} 简体中文包（macOS）" --notes "${notes}"
           fi
 
       - name: Sync localization statistics to README
@@ -116,28 +116,28 @@ jobs:
           REF_NAME: ${{ github.ref_name }}
         run: |
           set -euo pipefail
-          if [[ "$SKIP_GENERATION" == "true" ]]; then
+          if [[ "${SKIP_GENERATION}" == "true" ]]; then
             temporary="$(mktemp -d)"
-            gh release download "desktop-$VERSION-zh-CN" --repo "$REPOSITORY" \
-              --pattern "GitHubDesktop-$VERSION-zh-CN-macos-arm64.zip" --dir "$temporary"
-            unzip -q "$temporary/GitHubDesktop-$VERSION-zh-CN-macos-arm64.zip" -d "$temporary/extracted"
-            report="$(find "$temporary/extracted" -name translation-report.json -print -quit)"
+            gh release download "desktop-${VERSION}-zh-CN" --repo "${REPOSITORY}" \
+              --pattern "GitHubDesktop-${VERSION}-zh-CN-macos-arm64.zip" --dir "${temporary}"
+            unzip -q "${temporary}/GitHubDesktop-${VERSION}-zh-CN-macos-arm64.zip" -d "${temporary}/extracted"
+            report="$(find "${temporary}/extracted" -name translation-report.json | head -n 1)"
           else
-            report="dist/app-$VERSION-arm64/translation-report.json"
+            report="dist/app-${VERSION}-arm64/translation-report.json"
           fi
-          if [ ! -f "$report" ]; then
-            echo "找不到翻译统计报告：$report" >&2
+          if [ ! -f "${report}" ]; then
+            echo "找不到翻译统计报告：${report}" >&2
             exit 1
           fi
 
-          node scripts/update-stats.cjs --report "$report" --version "$VERSION" --repo "$REPOSITORY"
+          node scripts/update-stats.cjs --report "${report}" --version "${VERSION}" --repo "${REPOSITORY}"
 
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md
           if ! git diff --cached --quiet; then
-            git commit -m "更新 GitHub Desktop $VERSION macOS 汉化统计"
-            git push origin "HEAD:$REF_NAME"
+            git commit -m "更新 GitHub Desktop ${VERSION} macOS 汉化统计"
+            git push origin "HEAD:${REF_NAME}"
           else
             echo 'README 统计没有变化，无需提交'
           fi

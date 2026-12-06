@@ -5,4 +5,4 @@ status=0
 /bin/bash ./install.sh "$@" || status=$?
 echo
 read -n 1 -s -r -p '按任意键关闭窗口…' || true
-exit "$status"
+exit "${status}"
