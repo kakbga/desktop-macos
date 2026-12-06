@@ -22,12 +22,22 @@
 
 ## 两个架构
 
-macOS 版有 Apple 芯片（arm64）和 Intel（x64）两个官方安装包。两者的 JavaScript 文件几乎相同，唯一差异是 `renderer.js` 里的更新源地址（arm64 带 `/arm64/`），因此汉化包也按架构分别生成：
+macOS 版有 Apple 芯片（arm64）和 Intel（x64）两个官方安装包。两个安装包里的文件并不完全相同，3.7.2 实测结果：
+
+| 文件 | arm64 | x64 | 是否相同 |
+| --- | ---: | ---: | --- |
+| `main.js` | 233,236 字节 | 233,236 字节 | 完全相同（SHA-256 一致） |
+| `renderer.js` | 4,052,794 字节 | 4,052,782 字节 | 不同，相差 12 字节 |
+| `crash.js` | 145,404 字节 | 145,404 字节 | 完全相同（不参与汉化） |
+
+`main.js` 两个架构通用，汉化结果也相同；`renderer.js` 的唯一差异是更新源地址——arm64 里是 `.../desktop/desktop/arm64/latest`，x64 里是 `.../desktop/desktop/latest`，所以原始文件和汉化结果都不同。`crash.js` 虽然相同，但生成器不处理它。
+
+因此汉化包按架构分别生成：
 
 - `GitHubDesktop-版本号-zh-CN-macos-arm64.zip`
 - `GitHubDesktop-版本号-zh-CN-macos-x64.zip`
 
-下载与自己的机器匹配的那一个。安装脚本会校验架构，不匹配会拒绝安装。
+词典 `locales/zh-CN.json` 两个架构共用。下载与自己的机器匹配的那一个，安装脚本会校验架构，不匹配会拒绝安装。
 
 ## 安装或恢复
 
@@ -78,10 +88,16 @@ GitHub Actions 每天北京时间 8:00 检查 GitHub Desktop 官方最新稳定�
 ./generate-latest.sh
 ```
 
-也可以使用本机已安装的 GitHub Desktop 生成单个架构：
+使用本机已安装的 GitHub Desktop 时，`generate.sh` 默认读取 `/Applications/GitHub Desktop.app`，不传参数即可：
 
 ```bash
-./generate.sh --app "/Applications/GitHub Desktop.app" --arch arm64
+./generate.sh
+```
+
+装在别的位置，或者想显式指定架构：
+
+```bash
+./generate.sh --app "/path/to/GitHub Desktop.app" --arch arm64
 ```
 
 首次运行如果提示 `Permission denied`，先执行 `chmod +x generate.sh scripts/mac/*.sh scripts/mac/*.command`，或者改用 `bash generate.sh`。
