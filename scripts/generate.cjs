@@ -11,6 +11,35 @@ const astJSON = ast => JSON.stringify(ast, (key, value) => ['start', 'end', 'loc
 const files = ['main.js', 'renderer.js']
 const architectures = ['arm64', 'x64']
 
+// Electron 的 role 菜单项没有 label 时用内置英文，只能补 label 才能本地化。
+const menuRoleLabels = [
+  ['{role:"services",submenu:[]}', '{role:"services",label:"服务",submenu:[]}'],
+  ['{role:"hide"}', '{role:"hide",label:"隐藏 GitHub Desktop"}'],
+  ['{role:"hideOthers"}', '{role:"hideOthers",label:"隐藏其他"}'],
+  ['{role:"unhide"}', '{role:"unhide",label:"全部显示"}'],
+  ['{role:"quit"}', '{role:"quit",label:"退出 GitHub Desktop"}'],
+  ['{role:"window",submenu:', '{role:"window",label:"窗口",submenu:'],
+  ['{role:"minimize"}', '{role:"minimize",label:"最小化"}'],
+  ['{role:"zoom"}', '{role:"zoom",label:"缩放"}'],
+  ['{role:"close"}', '{role:"close",label:"关闭窗口"}'],
+  ['{role:"front"}', '{role:"front",label:"全部置于顶层"}'],
+  ['{role:"help",submenu:', '{role:"help",label:"帮助",submenu:'],
+]
+
+function localizeMenuRoles(source) {
+  let result = source
+  for (const [from, to] of menuRoleLabels) {
+    const count = result.split(from).length - 1
+    if (count !== 1) {
+      console.warn(`警告：菜单结构出现 ${count} 次，预期 1 次，已跳过：${from}`)
+      continue
+    }
+    result = result.replace(from, to)
+  }
+  parse(result)
+  return result
+}
+
 function versionParts(value) { return value.split('.').map(Number) }
 function compareVersions(left, right) {
   const a = versionParts(left), b = versionParts(right)
@@ -204,10 +233,12 @@ function generate({ app, output, arch, dictionaryPath = path.join(projectRoot, '
     const original = fs.readFileSync(path.join(input, file))
     const result = patch(original.toString('utf8'), path.join(input, file + '.map'), dictionary)
     if (!result.occurrences) throw new Error(`${file} 未匹配到翻译。请检查版本和词典，已停止生成。`)
-    report.files[file] = { originalSha256: hash(original), translatedSha256: hash(result.result), occurrences: result.occurrences }
+    // Electron 的 role 菜单项没有 label，需要在翻译后补上。
+    const translated = file === 'main.js' ? localizeMenuRoles(result.result) : result.result
+    report.files[file] = { originalSha256: hash(original), translatedSha256: hash(translated), occurrences: result.occurrences }
     report.applied.push(...result.applied.map(x=>({file,...x})))
     report.pendingCandidates.push(...result.pending.map(x=>({file,...x})))
-    artifacts.set(path.join('resources', 'app', file), result.result)
+    artifacts.set(path.join('resources', 'app', file), translated)
     const license = file + '.LICENSE.txt'
     if (fs.existsSync(path.join(input, license))) artifacts.set(path.join('resources', 'app', license), fs.readFileSync(path.join(input, license)))
   }

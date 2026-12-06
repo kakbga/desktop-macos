@@ -6,6 +6,8 @@
 
 汉化对象是程序包内的 `resources/app/main.js` 和 `resources/app/renderer.js`，由脚本按 source map 精确替换界面文案，并在替换后校验程序结构不变。崩溃页面 `crash.js` 不在处理范围内。
 
+Electron 的内置菜单角色（`Window`、`Help`、`Minimize`、`Zoom`、`Services`、`Hide…`、`Quit…` 等）默认使用英文标签，不会随系统语言变化，生成器会在 `main.js` 里给这些项补上中文 label。
+
 ## 汉化统计
 
 <!-- localization-stats:start -->

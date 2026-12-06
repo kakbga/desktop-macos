@@ -14140,6 +14140,13 @@
       "sources": [
         "app/src/main-process/menu/build-default-menu.ts"
       ]
+    },
+    {
+      "text": "Cut",
+      "translation": "剪切",
+      "sources": [
+        "app/src/main-process/menu/build-default-menu.ts"
+      ]
     }
   ]
 }
