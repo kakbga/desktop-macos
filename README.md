@@ -52,7 +52,6 @@ APP_PATH="$HOME/Applications/GitHub Desktop.app" ./install.sh
 | GitHub Desktop 版本 | 下载 |
 | --- | --- |
 | 3.7.2（最新） | [arm64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.2-zh-CN/GitHubDesktop-3.7.2-zh-CN-macos-arm64.zip) / [x64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.2-zh-CN/GitHubDesktop-3.7.2-zh-CN-macos-x64.zip) |
-| 3.7.1 | [arm64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.1-zh-CN/GitHubDesktop-3.7.1-zh-CN-macos-arm64.zip) / [x64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.1-zh-CN/GitHubDesktop-3.7.1-zh-CN-macos-x64.zip) |
 <!-- localization-history:end -->
 
 ## 签名与自动更新
