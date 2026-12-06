@@ -1,2 +1,92 @@
-# desktop-macos
+# GitHub Desktop macOS 简体中文汉化工具
 
+本仓库提供 macOS 版 GitHub Desktop 的简体中文词典、汉化包生成工具，以及可直接安装的汉化补丁。
+
+汉化对象是程序包内的 `resources/app/main.js` 和 `resources/app/renderer.js`，由脚本按 source map 精确替换界面文案，并在替换后校验程序结构不变。崩溃页面 `crash.js` 不在处理范围内。
+
+## 两个架构
+
+macOS 版有 Apple 芯片（arm64）和 Intel（x64）两个官方安装包。两者的 JavaScript 文件几乎相同，唯一差异是 `renderer.js` 里的更新源地址（arm64 带 `/arm64/`），因此汉化包也按架构分别生成：
+
+- `GitHubDesktop-版本号-zh-CN-macos-arm64.zip`
+- `GitHubDesktop-版本号-zh-CN-macos-x64.zip`
+
+下载与自己的机器匹配的那一个。安装脚本会校验架构，不匹配会拒绝安装。
+
+## 安装或恢复
+
+1. 完全退出 GitHub Desktop。
+2. 解压对应架构的汉化包，进入 `app-版本号-架构` 文件夹。
+3. 双击 `install.command` 安装；如果提示无法执行，在该目录的终端里运行 `chmod +x install.command` 后再双击。
+4. 恢复英文界面：双击同一文件夹里的 `restore.command`。
+
+安装脚本会校验版本、架构和原文件哈希，并在替换前把原版文件备份到 `Contents/Resources/app/.zh-cn-backup`。更新同一版本的汉化时，先运行旧包的 `restore.command`，再运行新包的 `install.command`。不要混用不同版本或不同架构的包。
+
+如果 GitHub Desktop 装在 `/Applications` 之外，可以用环境变量指定：
+
+```bash
+APP_PATH="$HOME/Applications/GitHub Desktop.app" ./install.sh
+```
+
+没有写入权限时用 `sudo bash install.sh`。
+
+## 签名与自动更新
+
+macOS 的 `.app` 经过签名和公证。替换其中的 JavaScript 文件会让签名失效，安装脚本会在最后尝试 ad-hoc 重新签名（`codesign --force --deep --sign -`）；如果失败，程序通常仍可启动，必要时在终端手动执行该命令。
+
+GitHub Desktop 的自动更新会整体替换 `.app`，汉化随之失效。更新到新版本后，需要等待对应版本的汉化包再安装；旧包会因为版本或哈希不匹配而拒绝安装。
+
+## 本地构建
+
+需要 Node.js 22 或更高版本，建议在 macOS 上执行（打包用到 `ditto`）。
+
+```bash
+./generate.sh --app "/Applications/GitHub Desktop.app" --arch arm64
+```
+
+首次运行如果提示 `Permission denied`，先执行 `chmod +x generate.sh scripts/mac/*.sh scripts/mac/*.command`，或者改用 `bash generate.sh`。
+
+也可以直接调用生成器（输出到 `dist/`）：
+
+```bash
+node scripts/generate.cjs --app "/Applications/GitHub Desktop.app" --arch arm64
+```
+
+`--app` 可以指向 `GitHub Desktop.app`、`Contents/Resources/app` 或解压出来的 `app-x.y.z` 目录。不传 `--arch` 时会根据 `renderer.js` 里的更新源地址自动判断。
+
+成功后产物位于：
+
+```text
+dist/
+├── app-版本号-架构/          # 解压后的汉化包
+└── GitHubDesktop-版本号-zh-CN-macos-架构.zip
+```
+
+生成器会输出本次匹配的文案数、替换处数和待审核候选数，详细结果见包内的 `translation-report.json`。
+
+## 审核和补充翻译
+
+包内的 `pending-ui-strings.json` 是待审核候选清单。macOS 版与 Windows 版共用一份词典 `locales/zh-CN.json`，但两个平台的菜单、右键菜单和部分对话框文案不同，因此 mac 上会有一批 Windows 版没有的候选，例如：
+
+- 菜单：`Settings…`、`About GitHub Desktop`、`Install Command Line Tool…`
+- 右键菜单：`Reveal in Finder`、`Open in Shell`、`Copy Repo Name`
+
+确认是用户界面文案后，在词典的 `entries` 数组中添加词条：
+
+```json
+{
+  "text": "Reveal in Finder",
+  "translation": "在访达中显示",
+  "sources": ["app/src/ui/lib/context-menu.ts"]
+}
+```
+
+`text` 和 `sources` 必须与候选清单中的原文和源码位置一致。若同一原文在不同位置需要不同译法，可加可选的 `sourceTranslations`。
+
+日志、断言、产品名、文件名和快捷键一般不需要翻译。
+
+## 来源与许可
+
+生成器和词典改编自 [kakbga/desktop-tool](https://github.com/kakbga/desktop-tool)（Windows 版），其基础词库和生成器又源自 [Johnserf-Seed](https://github.com/Johnserf-Seed/GitHub-Desktop-Chinese-Language-Pack)。
+
+本项目使用 MIT 许可证。GitHub Desktop 及第三方组件保留各自的许可证。

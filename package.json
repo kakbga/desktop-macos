@@ -1,0 +1,9 @@
+{
+  "name": "github-desktop-macos-chinese-language-pack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub Desktop macOS 简体中文汉化包生成器",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "generate": "node scripts/generate.cjs" }
+}
