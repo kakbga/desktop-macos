@@ -149,13 +149,6 @@
       ]
     },
     {
-      "text": " files (add to .gitignore)",
-      "translation": " 文件（添加到 .gitignore）",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
-      ]
-    },
-    {
       "text": " for ",
       "translation": "，适用于 ",
       "sources": [
@@ -410,31 +403,10 @@
       ]
     },
     {
-      "text": " repository alias",
-      "translation": " 仓库别名",
-      "sources": [
-        "app/src/ui/change-repository-alias/change-repository-alias-dialog.tsx"
-      ]
-    },
-    {
       "text": " Resolve with Copilot",
       "translation": " 使用 Copilot 解决",
       "sources": [
         "app/src/ui/multi-commit-operation/dialog/conflicts-dialog.tsx"
-      ]
-    },
-    {
-      "text": " selected changes",
-      "translation": " 所选更改",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
-      ]
-    },
-    {
-      "text": " selected files (add to .gitignore)",
-      "translation": " 个所选文件（添加到 .gitignore）",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
       ]
     },
     {
@@ -491,13 +463,6 @@
       ]
     },
     {
-      "text": " Toggle Chan&ges Filter",
-      "translation": "切换更改筛选(&G)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": " used",
       "translation": " 已使用",
       "sources": [
@@ -524,13 +489,6 @@
       "translation": " 宽度 ",
       "sources": [
         "app/src/ui/resizable/resizable.tsx"
-      ]
-    },
-    {
-      "text": " will require force push",
-      "translation": " 将需要强制推送",
-      "sources": [
-        "app/src/ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx"
       ]
     },
     {
@@ -723,218 +681,8 @@
       ]
     },
     {
-      "text": "&About GitHub Desktop",
-      "translation": "关于 GitHub Desktop(&A)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Branch",
-      "translation": "分支(&B)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Branches list",
-      "translation": "分支列表(&B)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Changes",
-      "translation": "更改(&C)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Compare to branch",
-      "translation": "与分支比较(&C)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Contact GitHub support…",
-      "translation": "联系 GitHub 支持(&C)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Copy",
-      "translation": "复制(&C)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Delete…",
-      "translation": "删除(&D)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Edit",
-      "translation": "编辑(&E)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Fetch",
-      "translation": "获取(&F)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&File",
-      "translation": "文件(&F)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Find",
-      "translation": "查找(&F)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Help",
-      "translation": "帮助(&H)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&History",
-      "translation": "历史记录(&H)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Merge into current branch…",
-      "translation": "合并到当前分支(&M)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Open in ",
-      "translation": "打开于(&O) ",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Options…",
-      "translation": "选项(&O)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Paste",
-      "translation": "粘贴(&P)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Redo",
-      "translation": "重做(&R)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "&Reload",
       "translation": "重新加载(&R)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Remove",
-      "translation": "移除(&R)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Remove…",
-      "translation": "移除(&R)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Rename…",
-      "translation": "重命名(&R)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Repository",
-      "translation": "仓库(&R)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Stash all changes",
-      "translation": "暂存所有更改(&S)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Stash all changes…",
-      "translation": "暂存所有更改(&S)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Toggle developer tools",
-      "translation": "切换开发者工具(&T)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Undo",
-      "translation": "撤销(&U)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&Update from ",
-      "translation": "从以下分支更新(&U)：",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&View",
-      "translation": "查看(&V)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "&View on GitHub",
-      "translation": "在 GitHub 上查看(&V)",
       "sources": [
         "app/src/main-process/menu/build-default-menu.ts"
       ]
@@ -979,13 +727,6 @@
       "translation": "1 条建议",
       "sources": [
         "app/src/ui/autocompletion/autocompleting-text-input.tsx"
-      ]
-    },
-    {
-      "text": "A branch allows you to work on different versions of a repository at one time. Create a\n                branch by going into the branch menu in the top bar and\n              clicking \"New branch\".",
-      "translation": "分支让你同时处理仓库的不同版本。在顶部的分支菜单中点击“新建分支”，即可创建分支。",
-      "sources": [
-        "app/src/ui/tutorial/tutorial-panel.tsx"
       ]
     },
     {
@@ -1111,13 +852,6 @@
       ]
     },
     {
-      "text": "Add &local repository…",
-      "translation": "添加本地仓库(&L)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Add a custom provider to use your own API keys with OpenAI-compatible endpoints, Azure, Anthropic, or local providers like Ollama.",
       "translation": "添加自定义提供商，使用你自己的 API 密钥连接兼容 OpenAI 的服务、Azure、Anthropic 或 Ollama 等本地服务。",
       "sources": [
@@ -1139,41 +873,6 @@
       ]
     },
     {
-      "text": "Add an Existing Repository from your local drive…",
-      "translation": "从本地磁盘添加现有仓库…",
-      "sources": [
-        "app/src/ui/no-repositories/no-repositories-view.tsx"
-      ]
-    },
-    {
-      "text": "Add certificate",
-      "translation": "添加证书",
-      "sources": [
-        "app/src/ui/untrusted-certificate/untrusted-certificate.tsx"
-      ]
-    },
-    {
-      "text": "Add co-authors",
-      "translation": "添加共同作者",
-      "sources": [
-        "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
-      "text": "Add custom provider",
-      "translation": "添加自定义提供商",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-provider-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Add existing repository…",
-      "translation": "添加现有仓库…",
-      "sources": [
-        "app/src/ui/repositories-list/repositories-list.tsx"
-      ]
-    },
-    {
       "text": "Add GitHub Enterprise account",
       "translation": "添加 GitHub Enterprise 账户",
       "sources": [
@@ -1181,67 +880,10 @@
       ]
     },
     {
-      "text": "Add local repository",
-      "translation": "添加本地仓库",
-      "sources": [
-        "app/src/ui/add-repository/add-existing-repository.tsx"
-      ]
-    },
-    {
-      "text": "Add model",
-      "translation": "添加模型",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-model-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Add model…",
-      "translation": "添加模型…",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-provider-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Add provider…",
-      "translation": "添加提供商…",
-      "sources": [
-        "app/src/ui/preferences/copilot-custom-providers-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Add repository",
-      "translation": "添加仓库",
-      "sources": [
-        "app/src/ui/tutorial/done.tsx",
-        "app/src/ui/add-repository/add-existing-repository.tsx"
-      ]
-    },
-    {
-      "text": "Add Signed-off-by trailer",
-      "translation": "添加 Signed-off-by 声明",
-      "sources": [
-        "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
       "text": "add this repository",
       "translation": "添加此仓库",
       "sources": [
         "app/src/ui/add-repository/create-repository.tsx"
-      ]
-    },
-    {
-      "text": "Add to dictionary",
-      "translation": "添加到词典",
-      "sources": [
-        "app/src/main-process/menu/build-spell-check-menu.ts"
-      ]
-    },
-    {
-      "text": "Add worktree",
-      "translation": "添加工作树",
-      "sources": [
-        "app/src/ui/worktrees/add-worktree-dialog.tsx"
       ]
     },
     {
@@ -1339,13 +981,6 @@
       ]
     },
     {
-      "text": "Allow empty commit",
-      "translation": "允许空提交",
-      "sources": [
-        "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
       "text": "Allow me to expose this secret",
       "translation": "允许我公开此密钥",
       "sources": [
@@ -1364,13 +999,6 @@
       "translation": "如果已经安装，请在以下位置指定应用路径：",
       "sources": [
         "app/src/ui/copilot-app/copilot-app-not-found-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Also move this repository to ",
-      "translation": "同时将此仓库移动到 ",
-      "sources": [
-        "app/src/ui/remove-repository/confirm-remove-repository.tsx"
       ]
     },
     {
@@ -1395,31 +1023,10 @@
       ]
     },
     {
-      "text": "Always use Copilot for conflict resolution?",
-      "translation": "始终使用 Copilot 解决冲突？",
-      "sources": [
-        "app/src/ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx"
-      ]
-    },
-    {
-      "text": "Always use Copilot when conflicts are detected",
-      "translation": "检测到冲突时始终使用 Copilot",
-      "sources": [
-        "app/src/ui/preferences/copilot-user-settings.tsx"
-      ]
-    },
-    {
       "text": "Amend",
       "translation": "修订",
       "sources": [
         "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
-      "text": "Amend commit…",
-      "translation": "修订提交…",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
       ]
     },
     {
@@ -1465,13 +1072,6 @@
       ]
     },
     {
-      "text": "API format",
-      "translation": "API 格式",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-provider-dialog.tsx"
-      ]
-    },
-    {
       "text": "API key",
       "translation": "API 密钥",
       "sources": [
@@ -1490,13 +1090,6 @@
       "translation": "外观",
       "sources": [
         "app/src/ui/preferences/preferences.tsx"
-      ]
-    },
-    {
-      "text": "Application menu",
-      "translation": "应用菜单",
-      "sources": [
-        "app/src/ui/app-menu/app-menu-bar.tsx"
       ]
     },
     {
@@ -1591,13 +1184,6 @@
       ]
     },
     {
-      "text": "Authentication failed",
-      "translation": "身份验证失败",
-      "sources": [
-        "app/src/ui/generic-git-auth/generic-git-auth.tsx"
-      ]
-    },
-    {
       "text": "Author",
       "translation": "作者",
       "sources": [
@@ -1616,13 +1202,6 @@
       "translation": "未知用户的头像",
       "sources": [
         "app/src/ui/lib/avatar.tsx"
-      ]
-    },
-    {
-      "text": "Azure API version",
-      "translation": "Azure API 版本",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-provider-dialog.tsx"
       ]
     },
     {
@@ -1682,13 +1261,6 @@
       ]
     },
     {
-      "text": "Branch name",
-      "translation": "分支名称",
-      "sources": [
-        "app/src/ui/worktrees/add-worktree-dialog.tsx"
-      ]
-    },
-    {
       "text": "Branch name '",
       "translation": "分支名称“",
       "sources": [
@@ -1728,20 +1300,6 @@
       "translation": "跳过 ",
       "sources": [
         "app/src/ui/secret-scanning/push-protection-error-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Bypass Commit hooks",
-      "translation": "跳过提交钩子",
-      "sources": [
-        "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
-      "text": "Bypass push detection",
-      "translation": "跳过推送检测",
-      "sources": [
-        "app/src/ui/secret-scanning/bypass-push-protection-dialog.tsx"
       ]
     },
     {
@@ -1960,28 +1518,6 @@
       ]
     },
     {
-      "text": "Checkout commit",
-      "translation": "检出提交",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": "Checkout commit?",
-      "translation": "检出提交？",
-      "sources": [
-        "app/src/ui/checkout/confirm-checkout-commit.tsx"
-      ]
-    },
-    {
-      "text": "Checkout in new worktree…",
-      "translation": "在新工作树中检出…",
-      "sources": [
-        "app/src/ui/branches/branch-list-item-context-menu.tsx",
-        "app/src/ui/branches/pull-request-list-item-context-menu.tsx"
-      ]
-    },
-    {
       "text": "Checks Summary",
       "translation": "检查摘要",
       "sources": [
@@ -2015,21 +1551,6 @@
       "sources": [
         "app/src/ui/history/commit-list.tsx",
         "app/src/ui/multi-commit-operation/choose-branch/choose-target-branch.tsx"
-      ]
-    },
-    {
-      "text": "Cherry-pick commit…",
-      "translation": "拣选提交…",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": "Cherry-pick to new branch",
-      "translation": "拣选到新分支",
-      "sources": [
-        "app/src/ui/multi-commit-operation/choose-branch/choose-target-branch.tsx",
-        "app/src/ui/multi-commit-operation/cherry-pick.tsx"
       ]
     },
     {
@@ -2082,13 +1603,6 @@
       ]
     },
     {
-      "text": "Choose the GitHub Copilot executable (github.exe).",
-      "translation": "请选择 GitHub Copilot 可执行文件（github.exe）。",
-      "sources": [
-        "app/src/ui/preferences/preferences.tsx"
-      ]
-    },
-    {
       "text": "Choose…",
       "translation": "选择…",
       "sources": [
@@ -2116,31 +1630,10 @@
       ]
     },
     {
-      "text": "Clo&ne repository…",
-      "translation": "克隆仓库(&N)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Clone",
       "translation": "克隆",
       "sources": [
         "app/src/ui/clone-repository/clone-repository.tsx",
-        "app/src/ui/no-repositories/no-repositories-view.tsx"
-      ]
-    },
-    {
-      "text": "Clone a repository",
-      "translation": "克隆仓库",
-      "sources": [
-        "app/src/ui/clone-repository/clone-repository.tsx"
-      ]
-    },
-    {
-      "text": "Clone a repository from the Internet…",
-      "translation": "从互联网克隆仓库…",
-      "sources": [
         "app/src/ui/no-repositories/no-repositories-view.tsx"
       ]
     },
@@ -2163,13 +1656,6 @@
       "translation": "克隆失败",
       "sources": [
         "app/src/ui/app-error.tsx"
-      ]
-    },
-    {
-      "text": "Clone repository…",
-      "translation": "克隆仓库…",
-      "sources": [
-        "app/src/ui/repositories-list/repositories-list.tsx"
       ]
     },
     {
@@ -2221,31 +1707,10 @@
       ]
     },
     {
-      "text": "Collapse expanded lines",
-      "translation": "收起已展开的行",
-      "sources": [
-        "app/src/ui/diff/side-by-side-diff.tsx"
-      ]
-    },
-    {
       "text": "Command line arguments",
       "translation": "命令行参数",
       "sources": [
         "app/src/ui/preferences/custom-integration-form.tsx"
-      ]
-    },
-    {
-      "text": "Command line tool installed",
-      "translation": "命令行工具已安装",
-      "sources": [
-        "app/src/ui/cli-installed/cli-installed.tsx"
-      ]
-    },
-    {
-      "text": "command prompt",
-      "translation": "命令提示符",
-      "sources": [
-        "app/src/ui/install-git/install.tsx"
       ]
     },
     {
@@ -2263,15 +1728,6 @@
       ]
     },
     {
-      "text": "Commit anyway",
-      "translation": "仍然提交",
-      "sources": [
-        "app/src/ui/changes/oversized-files-warning.tsx",
-        "app/src/ui/unknown-authors/unknown-authors-dialog.tsx",
-        "app/src/ui/changes/confirm-commit-filtered-changes-dialog.tsx"
-      ]
-    },
-    {
       "text": "Commit description",
       "translation": "提交描述",
       "sources": [
@@ -2283,13 +1739,6 @@
       "translation": "提交失败",
       "sources": [
         "app/src/ui/app-error.tsx"
-      ]
-    },
-    {
-      "text": "Commit filtered changes?",
-      "translation": "提交被筛选隐藏的更改？",
-      "sources": [
-        "app/src/ui/changes/confirm-commit-filtered-changes-dialog.tsx"
       ]
     },
     {
@@ -2307,31 +1756,10 @@
       ]
     },
     {
-      "text": "Commit message generation",
-      "translation": "提交信息生成",
-      "sources": [
-        "app/src/ui/preferences/copilot-user-settings.tsx"
-      ]
-    },
-    {
       "text": "Commit message override",
       "translation": "覆盖提交信息",
       "sources": [
         "app/src/ui/generate-commit-message/generate-commit-message-override-warning.tsx"
-      ]
-    },
-    {
-      "text": "Commit message rule failures",
-      "translation": "提交信息不符合规则",
-      "sources": [
-        "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
-      "text": "Commit reachability",
-      "translation": "提交可达性",
-      "sources": [
-        "app/src/ui/history/unreachable-commits-dialog.tsx"
       ]
     },
     {
@@ -2398,13 +1826,6 @@
       ]
     },
     {
-      "text": "Compare on &GitHub",
-      "translation": "在 GitHub 上比较(&G)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Completeness indicator. ",
       "translation": "完成状态指示。",
       "sources": [
@@ -2426,25 +1847,10 @@
       ]
     },
     {
-      "text": "Configure custom editor…",
-      "translation": "配置自定义编辑器…",
-      "sources": [
-        "app/src/ui/preferences/integrations.tsx",
-        "app/src/ui/open-with-external-editor/open-with-external-editor.tsx"
-      ]
-    },
-    {
       "text": "Configure custom providers…",
       "translation": "配置自定义提供商…",
       "sources": [
         "app/src/ui/lib/copilot-model-picker.tsx"
-      ]
-    },
-    {
-      "text": "Configure custom shell…",
-      "translation": "配置自定义终端…",
-      "sources": [
-        "app/src/ui/preferences/integrations.tsx"
       ]
     },
     {
@@ -2469,13 +1875,6 @@
       ]
     },
     {
-      "text": "Confirm abort ",
-      "translation": "确认中止 ",
-      "sources": [
-        "app/src/ui/multi-commit-operation/dialog/confirm-abort-dialog.tsx"
-      ]
-    },
-    {
       "text": "Confirm committing conflicted files",
       "translation": "确认提交存在冲突的文件",
       "sources": [
@@ -2483,32 +1882,10 @@
       ]
     },
     {
-      "text": "Confirm discard all changes",
-      "translation": "确认丢弃所有更改",
-      "sources": [
-        "app/src/ui/discard-changes/discard-changes-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Confirm discard changes",
-      "translation": "确认丢弃更改",
-      "sources": [
-        "app/src/ui/discard-changes/discard-changes-dialog.tsx",
-        "app/src/ui/discard-changes/discard-selection-dialog.tsx"
-      ]
-    },
-    {
       "text": "Confirm this address appears in your browser. Otherwise, cancel and contact your repository administrator.",
       "translation": "请确认浏览器中显示的是此地址；否则请取消并联系仓库管理员。",
       "sources": [
         "app/src/ui/lib/enterprise-server-confirmation.tsx"
-      ]
-    },
-    {
-      "text": "Conflict resolution",
-      "translation": "冲突解决",
-      "sources": [
-        "app/src/ui/preferences/copilot-user-settings.tsx"
       ]
     },
     {
@@ -2547,32 +1924,10 @@
       ]
     },
     {
-      "text": "Continue in browser",
-      "translation": "在浏览器中继续",
-      "sources": [
-        "app/src/ui/workflow-push-rejected/workflow-push-rejected.tsx",
-        "app/src/ui/saml-reauth-required/saml-reauth-required.tsx"
-      ]
-    },
-    {
       "text": "Continue rebase",
       "translation": "继续变基",
       "sources": [
         "app/src/ui/changes/continue-rebase.tsx"
-      ]
-    },
-    {
-      "text": "Continue with browser",
-      "translation": "通过浏览器继续",
-      "sources": [
-        "app/src/ui/sign-in/sign-in.tsx"
-      ]
-    },
-    {
-      "text": "Contract active resizable",
-      "translation": "缩小当前面板",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
     {
@@ -2625,13 +1980,6 @@
       ]
     },
     {
-      "text": "Copilot settings",
-      "translation": "Copilot 设置",
-      "sources": [
-        "app/src/ui/preferences/copilot-settings-dialog.tsx"
-      ]
-    },
-    {
       "text": "Copy",
       "translation": "复制",
       "sources": [
@@ -2640,71 +1988,8 @@
       ]
     },
     {
-      "text": "Copy branch name",
-      "translation": "复制分支名称",
-      "sources": [
-        "app/src/ui/branches/branch-list-item-context-menu.tsx"
-      ]
-    },
-    {
-      "text": "Copy file path",
-      "translation": "复制文件路径",
-      "sources": [
-        "app/src/ui/lib/context-menu.ts"
-      ]
-    },
-    {
-      "text": "Copy paths",
-      "translation": "复制路径",
-      "sources": [
-        "app/src/ui/lib/context-menu.ts"
-      ]
-    },
-    {
-      "text": "Copy relative file path",
-      "translation": "复制相对文件路径",
-      "sources": [
-        "app/src/ui/lib/context-menu.ts"
-      ]
-    },
-    {
-      "text": "Copy relative paths",
-      "translation": "复制相对路径",
-      "sources": [
-        "app/src/ui/lib/context-menu.ts"
-      ]
-    },
-    {
-      "text": "Copy repo name",
-      "translation": "复制仓库名称",
-      "sources": [
-        "app/src/ui/repositories-list/repository-list-item-context-menu.ts"
-      ]
-    },
-    {
-      "text": "Copy repo path",
-      "translation": "复制仓库路径",
-      "sources": [
-        "app/src/ui/repositories-list/repository-list-item-context-menu.ts"
-      ]
-    },
-    {
       "text": "Copy SHA",
       "translation": "复制 SHA",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": "Copy tag",
-      "translation": "复制标签",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": "Copy tags",
-      "translation": "复制标签",
       "sources": [
         "app/src/ui/history/commit-list.tsx"
       ]
@@ -2730,20 +2015,6 @@
       "translation": "复制到",
       "sources": [
         "app/src/ui/drag-elements/commit-drag-element.tsx"
-      ]
-    },
-    {
-      "text": "Copy worktree name",
-      "translation": "复制工作树名称",
-      "sources": [
-        "app/src/ui/worktrees/worktree-list-item-context-menu.ts"
-      ]
-    },
-    {
-      "text": "Copy worktree path",
-      "translation": "复制工作树路径",
-      "sources": [
-        "app/src/ui/worktrees/worktree-list-item-context-menu.ts"
       ]
     },
     {
@@ -2797,20 +2068,6 @@
       ]
     },
     {
-      "text": "Create &issue on GitHub",
-      "translation": "在 GitHub 上创建议题(&I)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Create &pull request",
-      "translation": "创建拉取请求(&P)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Create a branch",
       "translation": "创建分支",
       "sources": [
@@ -2848,13 +2105,6 @@
       ]
     },
     {
-      "text": "Create a New Repository on your local drive…",
-      "translation": "在本地磁盘创建新仓库…",
-      "sources": [
-        "app/src/ui/no-repositories/no-repositories-view.tsx"
-      ]
-    },
-    {
       "text": "create a pull request",
       "translation": "创建拉取请求",
       "sources": [
@@ -2876,34 +2126,6 @@
       ]
     },
     {
-      "text": "Create a tag",
-      "translation": "创建标签",
-      "sources": [
-        "app/src/ui/create-tag/create-tag-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Create a tutorial repository…",
-      "translation": "创建教程仓库…",
-      "sources": [
-        "app/src/ui/no-repositories/no-repositories-view.tsx"
-      ]
-    },
-    {
-      "text": "Create branch",
-      "translation": "创建分支",
-      "sources": [
-        "app/src/ui/create-branch/create-branch-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Create branch and cherry-pick",
-      "translation": "创建分支并拣选",
-      "sources": [
-        "app/src/ui/multi-commit-operation/cherry-pick.tsx"
-      ]
-    },
-    {
       "text": "Create branch based on…",
       "translation": "基于以下分支创建…",
       "sources": [
@@ -2911,31 +2133,10 @@
       ]
     },
     {
-      "text": "Create branch from commit",
-      "translation": "从此提交创建分支",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
       "text": "Create commit",
       "translation": "创建提交",
       "sources": [
         "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
-      "text": "Create new branch",
-      "translation": "创建新分支",
-      "sources": [
-        "app/src/ui/branches/no-branches.tsx"
-      ]
-    },
-    {
-      "text": "Create new repository…",
-      "translation": "创建新仓库…",
-      "sources": [
-        "app/src/ui/repositories-list/repositories-list.tsx"
       ]
     },
     {
@@ -2947,39 +2148,10 @@
       ]
     },
     {
-      "text": "Create repository",
-      "translation": "创建仓库",
-      "sources": [
-        "app/src/ui/tutorial/done.tsx",
-        "app/src/ui/add-repository/create-repository.tsx"
-      ]
-    },
-    {
-      "text": "Create tag",
-      "translation": "创建标签",
-      "sources": [
-        "app/src/ui/create-tag/create-tag-dialog.tsx"
-      ]
-    },
-    {
       "text": "Create Tag…",
       "translation": "创建标签…",
       "sources": [
         "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": "Create without pushing",
-      "translation": "创建但不推送",
-      "sources": [
-        "app/src/ui/branches/push-branch-commits.tsx"
-      ]
-    },
-    {
-      "text": "Create worktree",
-      "translation": "创建工作树",
-      "sources": [
-        "app/src/ui/worktrees/add-worktree-dialog.tsx"
       ]
     },
     {
@@ -3018,13 +2190,6 @@
       ]
     },
     {
-      "text": "Cu&t",
-      "translation": "剪切(&T)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Current",
       "translation": "当前",
       "sources": [
@@ -3040,13 +2205,6 @@
       ]
     },
     {
-      "text": "Current branch",
-      "translation": "当前分支",
-      "sources": [
-        "app/src/ui/toolbar/branch-dropdown.tsx"
-      ]
-    },
-    {
       "text": "Current branch dropdown button",
       "translation": "当前分支下拉按钮",
       "sources": [
@@ -3058,20 +2216,6 @@
       "translation": "当前分支为 ",
       "sources": [
         "app/src/ui/toolbar/branch-dropdown.tsx"
-      ]
-    },
-    {
-      "text": "Current repository",
-      "translation": "当前仓库",
-      "sources": [
-        "app/src/ui/app.tsx"
-      ]
-    },
-    {
-      "text": "Current worktree",
-      "translation": "当前工作树",
-      "sources": [
-        "app/src/ui/toolbar/worktree-dropdown.tsx"
       ]
     },
     {
@@ -3103,22 +2247,8 @@
       ]
     },
     {
-      "text": "Custom providers",
-      "translation": "自定义提供商",
-      "sources": [
-        "app/src/ui/preferences/copilot-custom-providers-dialog.tsx"
-      ]
-    },
-    {
       "text": "Dark",
       "translation": "深色",
-      "sources": [
-        "app/src/ui/preferences/appearance.tsx"
-      ]
-    },
-    {
-      "text": "Date format",
-      "translation": "日期格式",
       "sources": [
         "app/src/ui/preferences/appearance.tsx"
       ]
@@ -3186,32 +2316,10 @@
       ]
     },
     {
-      "text": "Delete branch",
-      "translation": "删除分支",
-      "sources": [
-        "app/src/ui/delete-branch/delete-branch-dialog.tsx",
-        "app/src/ui/delete-branch/delete-pull-request-dialog.tsx"
-      ]
-    },
-    {
       "text": "Delete file",
       "translation": "删除文件",
       "sources": [
         "app/src/ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts"
-      ]
-    },
-    {
-      "text": "Delete remote branch",
-      "translation": "删除远程分支",
-      "sources": [
-        "app/src/ui/delete-branch/delete-remote-branch-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Delete tag",
-      "translation": "删除标签",
-      "sources": [
-        "app/src/ui/delete-tag/delete-tag-dialog.tsx"
       ]
     },
     {
@@ -3233,20 +2341,6 @@
       "translation": "删除锁文件",
       "sources": [
         "app/src/ui/lib/config-lock-file-exists.tsx"
-      ]
-    },
-    {
-      "text": "Delete worktree",
-      "translation": "删除工作树",
-      "sources": [
-        "app/src/ui/worktrees/delete-worktree-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Delete worktree failed",
-      "translation": "删除工作树失败",
-      "sources": [
-        "app/src/ui/worktrees/delete-worktree-failed-dialog.tsx"
       ]
     },
     {
@@ -3319,20 +2413,6 @@
       ]
     },
     {
-      "text": "Diff Options",
-      "translation": "差异选项",
-      "sources": [
-        "app/src/ui/diff/diff-options.tsx"
-      ]
-    },
-    {
-      "text": "Diff tab size",
-      "translation": "差异视图制表符宽度",
-      "sources": [
-        "app/src/ui/preferences/appearance.tsx"
-      ]
-    },
-    {
       "text": "Difference",
       "translation": "差异比较",
       "sources": [
@@ -3354,13 +2434,6 @@
       ]
     },
     {
-      "text": "Disable commit spellcheck",
-      "translation": "关闭提交信息拼写检查",
-      "sources": [
-        "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
       "text": "Discard",
       "translation": "丢弃",
       "sources": [
@@ -3374,44 +2447,6 @@
       "sources": [
         "app/src/ui/diff/side-by-side-diff.tsx",
         "app/src/ui/changes/filter-changes-list.tsx"
-      ]
-    },
-    {
-      "text": "Discard all changes",
-      "translation": "丢弃所有更改",
-      "sources": [
-        "app/src/ui/discard-changes/discard-changes-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Discard all changes…",
-      "translation": "丢弃所有更改…",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx",
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Discard changes",
-      "translation": "丢弃更改",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx",
-        "app/src/ui/discard-changes/discard-changes-dialog.tsx",
-        "app/src/ui/discard-changes/discard-selection-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Discard stash?",
-      "translation": "丢弃暂存？",
-      "sources": [
-        "app/src/ui/stashing/confirm-discard-stash.tsx"
-      ]
-    },
-    {
-      "text": "Discarded changes will be unrecoverable",
-      "translation": "丢弃的更改将无法恢复",
-      "sources": [
-        "app/src/ui/discard-changes/discard-changes-retry-dialog.tsx"
       ]
     },
     {
@@ -3450,13 +2485,6 @@
       "translation": "关闭此消息",
       "sources": [
         "app/src/ui/banners/banner.tsx"
-      ]
-    },
-    {
-      "text": "Display name",
-      "translation": "显示名称",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-model-dialog.tsx"
       ]
     },
     {
@@ -3572,13 +2600,6 @@
       ]
     },
     {
-      "text": "E&xit",
-      "translation": "退出(&X)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Edit ",
       "translation": "编辑 ",
       "sources": [
@@ -3591,20 +2612,6 @@
       "translation": "编辑文件",
       "sources": [
         "app/src/ui/tutorial/tutorial-panel.tsx"
-      ]
-    },
-    {
-      "text": "Edit custom provider",
-      "translation": "编辑自定义提供商",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-provider-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Edit model",
-      "translation": "编辑模型",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-model-dialog.tsx"
       ]
     },
     {
@@ -3663,13 +2670,6 @@
       "translation": "zh-CN",
       "sources": [
         "app/src/lib/format-relative.ts"
-      ]
-    },
-    {
-      "text": "Enable commit spellcheck",
-      "translation": "开启提交信息拼写检查",
-      "sources": [
-        "app/src/ui/changes/commit-message.tsx"
       ]
     },
     {
@@ -3747,13 +2747,6 @@
       ]
     },
     {
-      "text": "Exclude selected files",
-      "translation": "排除所选文件",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
-      ]
-    },
-    {
       "text": "Excluded from commit",
       "translation": "不包含在提交中",
       "sources": [
@@ -3768,26 +2761,11 @@
       ]
     },
     {
-      "text": "Exit tutorial",
-      "translation": "退出教程",
-      "sources": [
-        "app/src/ui/tutorial/tutorial-panel.tsx",
-        "app/src/ui/tutorial/confirm-exit-tutorial.tsx"
-      ]
-    },
-    {
       "text": "Expand",
       "translation": "展开",
       "sources": [
         "app/src/ui/history/expandable-commit-summary.tsx",
         "app/src/ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx"
-      ]
-    },
-    {
-      "text": "Expand active resizable",
-      "translation": "扩大当前面板",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
     {
@@ -3826,13 +2804,6 @@
       ]
     },
     {
-      "text": "Expand whole file",
-      "translation": "展开整个文件",
-      "sources": [
-        "app/src/ui/diff/side-by-side-diff.tsx"
-      ]
-    },
-    {
       "text": "Expanded",
       "translation": "已展开",
       "sources": [
@@ -3851,13 +2822,6 @@
       "translation": "探索 GitHub 上的项目",
       "sources": [
         "app/src/ui/tutorial/done.tsx"
-      ]
-    },
-    {
-      "text": "Explorer",
-      "translation": "文件资源管理器",
-      "sources": [
-        "app/src/ui/changes/no-changes.tsx"
       ]
     },
     {
@@ -3909,25 +2873,10 @@
       ]
     },
     {
-      "text": "File → Options → Copilot",
-      "translation": "文件 → 选项 → Copilot",
-      "sources": [
-        "app/src/ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx"
-      ]
-    },
-    {
       "text": "File does not exist on ",
       "translation": "文件不存在于 ",
       "sources": [
         "app/src/ui/lib/conflicts/unmerged-file.tsx"
-      ]
-    },
-    {
-      "text": "File does not exist on disk",
-      "translation": "磁盘上不存在此文件",
-      "sources": [
-        "app/src/ui/history/selected-commits.tsx",
-        "app/src/ui/open-pull-request/pull-request-files-changed.tsx"
       ]
     },
     {
@@ -3980,13 +2929,6 @@
       "translation": "超过限制的文件",
       "sources": [
         "app/src/ui/app-error.tsx"
-      ]
-    },
-    {
-      "text": "Files too large",
-      "translation": "文件过大",
-      "sources": [
-        "app/src/ui/changes/oversized-files-warning.tsx"
       ]
     },
     {
@@ -4077,20 +3019,6 @@
       ]
     },
     {
-      "text": "Force P&ush",
-      "translation": "强制推送(&U)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Force P&ush…",
-      "translation": "强制推送(&U)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Force push ",
       "translation": "强制推送 ",
       "sources": [
@@ -4113,24 +3041,10 @@
       ]
     },
     {
-      "text": "Fork behavior",
-      "translation": "派生仓库行为",
-      "sources": [
-        "app/src/ui/repository-settings/repository-settings.tsx"
-      ]
-    },
-    {
       "text": "fork behavior settings",
       "translation": "派生仓库行为设置",
       "sources": [
         "app/src/ui/create-branch/create-branch-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Fork this repository",
-      "translation": "派生此仓库",
-      "sources": [
-        "app/src/ui/forks/create-fork-dialog.tsx"
       ]
     },
     {
@@ -4184,20 +3098,6 @@
       ]
     },
     {
-      "text": "Git config",
-      "translation": "Git 配置",
-      "sources": [
-        "app/src/ui/repository-settings/repository-settings.tsx"
-      ]
-    },
-    {
-      "text": "Git ignore",
-      "translation": "Git 忽略规则",
-      "sources": [
-        "app/src/ui/add-repository/create-repository.tsx"
-      ]
-    },
-    {
       "text": "Git is configured to convert them",
       "translation": "Git 已配置为转换它们",
       "sources": [
@@ -4209,13 +3109,6 @@
       "translation": "Git 正在请求登录以下服务器的权限：",
       "sources": [
         "app/src/ui/lib/enterprise-server-confirmation.tsx"
-      ]
-    },
-    {
-      "text": "git options",
-      "translation": "Git 选项",
-      "sources": [
-        "app/src/ui/changes/commit-message-avatar.tsx"
       ]
     },
     {
@@ -4268,13 +3161,6 @@
       ]
     },
     {
-      "text": "Go to &Summary",
-      "translation": "转到提交摘要(&S)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "grant permission",
       "translation": "授予权限",
       "sources": [
@@ -4294,13 +3180,6 @@
       "translation": "好的提交摘要应少于 50 个字符。请在描述栏填写补充信息。",
       "sources": [
         "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
-      "text": "H&ide stashed changes",
-      "translation": "隐藏暂存更改(&I)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
     {
@@ -4358,13 +3237,6 @@
       "translation": "隐藏",
       "sources": [
         "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Hide whitespace changes",
-      "translation": "隐藏空白字符更改",
-      "sources": [
-        "app/src/ui/diff/diff-options.tsx"
       ]
     },
     {
@@ -4495,31 +3367,10 @@
       ]
     },
     {
-      "text": "Ignore all ",
-      "translation": "忽略所有 ",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
-      ]
-    },
-    {
       "text": "Ignore and Continue",
       "translation": "忽略并继续",
       "sources": [
         "app/src/ui/hook-failed/hook-failed.tsx"
-      ]
-    },
-    {
-      "text": "Ignore file (add to .gitignore)",
-      "translation": "忽略文件（添加到 .gitignore）",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
-      ]
-    },
-    {
-      "text": "Ignore folder (add to .gitignore)",
-      "translation": "忽略文件夹（添加到 .gitignore）",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
       ]
     },
     {
@@ -4556,13 +3407,6 @@
       "translation": "在某些情况下，这可能符合预期。例如：",
       "sources": [
         "app/src/ui/untrusted-certificate/untrusted-certificate.tsx"
-      ]
-    },
-    {
-      "text": "Include selected files",
-      "translation": "包含所选文件",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
       ]
     },
     {
@@ -4637,24 +3481,10 @@
       ]
     },
     {
-      "text": "Install and restart",
-      "translation": "安装并重启",
-      "sources": [
-        "app/src/ui/release-notes/release-notes-dialog.tsx"
-      ]
-    },
-    {
       "text": "Install Git",
       "translation": "安装 Git",
       "sources": [
         "app/src/ui/install-git/install.tsx"
-      ]
-    },
-    {
-      "text": "Installing update…",
-      "translation": "正在安装更新…",
-      "sources": [
-        "app/src/ui/installing-update/installing-update.tsx"
       ]
     },
     {
@@ -4697,13 +3527,6 @@
       "translation": "无效的 URL",
       "sources": [
         "app/src/ui/lib/enterprise-validate-url.ts"
-      ]
-    },
-    {
-      "text": "Invalidated account token",
-      "translation": "账户授权已失效",
-      "sources": [
-        "app/src/ui/invalidated-token/invalidated-token.tsx"
       ]
     },
     {
@@ -5012,16 +3835,6 @@
       ]
     },
     {
-      "text": "Local path",
-      "translation": "本地路径",
-      "sources": [
-        "app/src/ui/add-repository/add-existing-repository.tsx",
-        "app/src/ui/lib/repository-path.tsx",
-        "app/src/ui/clone-repository/clone-generic-repository.tsx",
-        "app/src/ui/clone-repository/clone-github-repository.tsx"
-      ]
-    },
-    {
       "text": "Locate…",
       "translation": "定位…",
       "sources": [
@@ -5113,13 +3926,6 @@
       "translation": "模型更改将用于后续的冲突解决。",
       "sources": [
         "app/src/ui/preferences/copilot-user-settings.tsx"
-      ]
-    },
-    {
-      "text": "Model identifier",
-      "translation": "模型标识符",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-model-dialog.tsx"
       ]
     },
     {
@@ -5232,28 +4038,6 @@
       ]
     },
     {
-      "text": "New &branch…",
-      "translation": "新建分支(&B)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "New &repository…",
-      "translation": "新建仓库(&R)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "New branch",
-      "translation": "新建分支",
-      "sources": [
-        "app/src/ui/branches/branch-list.tsx",
-        "app/src/ui/branches/branches-container.tsx"
-      ]
-    },
-    {
       "text": "New files",
       "translation": "新文件",
       "sources": [
@@ -5268,35 +4052,6 @@
       ]
     },
     {
-      "text": "New work&tree…",
-      "translation": "新建工作树(&T)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "New worktree",
-      "translation": "新建工作树",
-      "sources": [
-        "app/src/ui/worktrees/worktree-list.tsx"
-      ]
-    },
-    {
-      "text": "New worktree…",
-      "translation": "新建工作树…",
-      "sources": [
-        "app/src/ui/repositories-list/repository-list-item-context-menu.ts",
-        "app/src/ui/toolbar/worktree-dropdown.tsx"
-      ]
-    },
-    {
-      "text": "Newer commits on remote",
-      "translation": "远程存在更新的提交",
-      "sources": [
-        "app/src/ui/push-needs-pull/push-needs-pull-warning.tsx"
-      ]
-    },
-    {
       "text": "No",
       "translation": "否",
       "sources": [
@@ -5304,13 +4059,6 @@
         "app/src/ui/invalidated-token/invalidated-token.tsx",
         "app/src/ui/ssh/add-ssh-host.tsx",
         "app/src/ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx"
-      ]
-    },
-    {
-      "text": "No branches to compare",
-      "translation": "没有可比较的分支",
-      "sources": [
-        "app/src/ui/history/compare.tsx"
       ]
     },
     {
@@ -5371,13 +4119,6 @@
       ]
     },
     {
-      "text": "No editor configured in Options > Advanced",
-      "translation": "尚未在“选项 > 高级”中配置编辑器",
-      "sources": [
-        "app/src/ui/lib/conflicts/unmerged-file.tsx"
-      ]
-    },
-    {
       "text": "No file selected",
       "translation": "未选择文件",
       "sources": [
@@ -5434,13 +4175,6 @@
       ]
     },
     {
-      "text": "No repositories",
-      "translation": "没有仓库",
-      "sources": [
-        "app/src/ui/app.tsx"
-      ]
-    },
-    {
       "text": "No repository selected",
       "translation": "未选择仓库",
       "sources": [
@@ -5493,14 +4227,6 @@
       ]
     },
     {
-      "text": "Not now",
-      "translation": "暂不",
-      "sources": [
-        "app/src/ui/lfs/initialize-lfs.tsx",
-        "app/src/ui/lfs/attribute-mismatch.tsx"
-      ]
-    },
-    {
       "text": "Not Now",
       "translation": "暂不",
       "sources": [
@@ -5523,20 +4249,6 @@
       "sources": [
         "app/src/ui/preferences/notifications.tsx",
         "app/src/ui/test-notifications/test-notifications.tsx"
-      ]
-    },
-    {
-      "text": "Number format",
-      "translation": "数字格式",
-      "sources": [
-        "app/src/ui/preferences/appearance.tsx"
-      ]
-    },
-    {
-      "text": "O&pen in ",
-      "translation": "打开于(&P) ",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
     {
@@ -5605,13 +4317,6 @@
       ]
     },
     {
-      "text": "Open &with…",
-      "translation": "打开方式(&W)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Open a pull request",
       "translation": "创建拉取请求",
       "sources": [
@@ -5634,24 +4339,10 @@
       ]
     },
     {
-      "text": "Open editor",
-      "translation": "打开编辑器",
-      "sources": [
-        "app/src/ui/tutorial/tutorial-panel.tsx"
-      ]
-    },
-    {
       "text": "Open file in external program.",
       "translation": "在外部程序中打开文件。",
       "sources": [
         "app/src/ui/diff/binary-file.tsx"
-      ]
-    },
-    {
-      "text": "Open git settings",
-      "translation": "打开 Git 设置",
-      "sources": [
-        "app/src/ui/changes/commit-message-avatar.tsx"
       ]
     },
     {
@@ -5671,56 +4362,10 @@
       }
     },
     {
-      "text": "Open in browser",
-      "translation": "在浏览器中打开",
-      "sources": [
-        "app/src/ui/tutorial/done.tsx",
-        "app/src/ui/notifications/pull-request-review.tsx",
-        "app/src/ui/notifications/pull-request-comment.tsx"
-      ]
-    },
-    {
       "text": "Open in command line,",
       "translation": "在命令行中打开，",
       "sources": [
         "app/src/ui/lib/conflicts/render-functions.tsx"
-      ]
-    },
-    {
-      "text": "Open in external editor",
-      "translation": "在外部编辑器中打开",
-      "sources": [
-        "app/src/ui/lib/context-menu.ts"
-      ]
-    },
-    {
-      "text": "Open in GitHub &Copilot",
-      "translation": "在 GitHub Copilot 中打开(&C)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Open in shell",
-      "translation": "在终端中打开",
-      "sources": [
-        "app/src/ui/lib/context-menu.ts"
-      ]
-    },
-    {
-      "text": "Open options",
-      "translation": "打开选项",
-      "sources": [
-        "app/src/ui/app-error.tsx",
-        "app/src/ui/editor/editor-error.tsx",
-        "app/src/ui/shell/shell-error.tsx"
-      ]
-    },
-    {
-      "text": "Open pull request",
-      "translation": "打开拉取请求",
-      "sources": [
-        "app/src/ui/tutorial/tutorial-panel.tsx"
       ]
     },
     {
@@ -5774,27 +4419,6 @@
       ]
     },
     {
-      "text": "Open with default program",
-      "translation": "使用默认程序打开",
-      "sources": [
-        "app/src/ui/lib/context-menu.ts"
-      ]
-    },
-    {
-      "text": "Open with…",
-      "translation": "打开方式…",
-      "sources": [
-        "app/src/ui/open-with-external-editor/open-with-external-editor.tsx"
-      ]
-    },
-    {
-      "text": "Open without Git",
-      "translation": "不安装 Git，直接打开",
-      "sources": [
-        "app/src/ui/install-git/install.tsx"
-      ]
-    },
-    {
       "text": "Open Your Card",
       "translation": "打开你的卡片",
       "sources": [
@@ -5823,14 +4447,6 @@
       ]
     },
     {
-      "text": "Options",
-      "translation": "选项",
-      "sources": [
-        "app/src/ui/changes/no-changes.tsx",
-        "app/src/ui/preferences/preferences.tsx"
-      ]
-    },
-    {
       "text": "Organization",
       "translation": "组织",
       "sources": [
@@ -5844,13 +4460,6 @@
         "app/src/ui/repositories-list/repositories-list.tsx",
         "app/src/ui/lib/git-config-user-form.tsx",
         "app/src/ui/release-notes/release-notes-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Other branches",
-      "translation": "其他分支",
-      "sources": [
-        "app/src/ui/branches/branch-list.tsx"
       ]
     },
     {
@@ -5879,20 +4488,6 @@
       "translation": "覆盖",
       "sources": [
         "app/src/ui/stash-changes/overwrite-stashed-changes-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Overwrite stash?",
-      "translation": "覆盖暂存？",
-      "sources": [
-        "app/src/ui/stash-changes/overwrite-stashed-changes-dialog.tsx"
-      ]
-    },
-    {
-      "text": "P&ush",
-      "translation": "推送(&U)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
     {
@@ -5929,20 +4524,6 @@
       "translation": "可执行文件路径",
       "sources": [
         "app/src/ui/preferences/custom-integration-form.tsx"
-      ]
-    },
-    {
-      "text": "path to github.exe",
-      "translation": "github.exe 的路径",
-      "sources": [
-        "app/src/ui/preferences/integrations.tsx"
-      ]
-    },
-    {
-      "text": "Permanently discard changes",
-      "translation": "永久丢弃更改",
-      "sources": [
-        "app/src/ui/discard-changes/discard-changes-retry-dialog.tsx"
       ]
     },
     {
@@ -6030,13 +4611,6 @@
       ]
     },
     {
-      "text": "Preview pull request",
-      "translation": "预览拉取请求",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Preview Pull Request",
       "translation": "预览拉取请求",
       "sources": [
@@ -6049,20 +4623,6 @@
       "translation": "预览当前分支的拉取请求",
       "sources": [
         "app/src/ui/changes/no-changes.tsx"
-      ]
-    },
-    {
-      "text": "Previous tags",
-      "translation": "已有标签",
-      "sources": [
-        "app/src/ui/create-tag/create-tag-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Primary remote repository (",
-      "translation": "主要远程仓库（",
-      "sources": [
-        "app/src/ui/repository-settings/remote.tsx"
       ]
     },
     {
@@ -6088,13 +4648,6 @@
       ]
     },
     {
-      "text": "Pu&ll",
-      "translation": "拉取(&L)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Publish",
       "translation": "发布",
       "sources": [
@@ -6108,13 +4661,6 @@
         "app/src/ui/toolbar/push-pull-button.tsx",
         "app/src/ui/branches/push-branch-commits.tsx",
         "app/src/ui/changes/no-changes.tsx"
-      ]
-    },
-    {
-      "text": "Publish branch?",
-      "translation": "发布分支？",
-      "sources": [
-        "app/src/ui/branches/push-branch-commits.tsx"
       ]
     },
     {
@@ -6198,13 +4744,6 @@
       ]
     },
     {
-      "text": "Pull requests",
-      "translation": "拉取请求",
-      "sources": [
-        "app/src/ui/branches/branches-container.tsx"
-      ]
-    },
-    {
       "text": "Pull requests in ",
       "translation": "拉取请求所在仓库：",
       "sources": [
@@ -6227,38 +4766,10 @@
       ]
     },
     {
-      "text": "Push blocked: secret detected",
-      "translation": "推送已阻止：检测到密钥",
-      "sources": [
-        "app/src/ui/secret-scanning/push-protection-error-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Push commits",
-      "translation": "推送提交",
-      "sources": [
-        "app/src/ui/branches/push-branch-commits.tsx"
-      ]
-    },
-    {
-      "text": "Push local changes?",
-      "translation": "推送本地更改？",
-      "sources": [
-        "app/src/ui/branches/push-branch-commits.tsx"
-      ]
-    },
-    {
       "text": "Push pull button",
       "translation": "推送与拉取按钮",
       "sources": [
         "app/src/ui/toolbar/push-pull-button.tsx"
-      ]
-    },
-    {
-      "text": "Push rejected",
-      "translation": "推送被拒绝",
-      "sources": [
-        "app/src/ui/workflow-push-rejected/workflow-push-rejected.tsx"
       ]
     },
     {
@@ -6283,31 +4794,10 @@
       ]
     },
     {
-      "text": "Quit anyway",
-      "translation": "仍然退出",
-      "sources": [
-        "app/src/ui/installing-update/installing-update.tsx"
-      ]
-    },
-    {
       "text": "Quota exceeded",
       "translation": "已超出配额",
       "sources": [
         "app/src/lib/copilot-error.ts"
-      ]
-    },
-    {
-      "text": "R&ebase current branch…",
-      "translation": "变基当前分支(&E)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Re-authorization required",
-      "translation": "需要重新授权",
-      "sources": [
-        "app/src/ui/saml-reauth-required/saml-reauth-required.tsx"
       ]
     },
     {
@@ -6320,22 +4810,8 @@
       ]
     },
     {
-      "text": "Re-run all checks",
-      "translation": "重新运行所有检查",
-      "sources": [
-        "app/src/ui/check-runs/ci-check-re-run-button.tsx"
-      ]
-    },
-    {
       "text": "Re-run Checks",
       "translation": "重新运行检查",
-      "sources": [
-        "app/src/ui/check-runs/ci-check-re-run-button.tsx"
-      ]
-    },
-    {
-      "text": "Re-run failed checks",
-      "translation": "重新运行失败的检查",
       "sources": [
         "app/src/ui/check-runs/ci-check-re-run-button.tsx"
       ]
@@ -6366,13 +4842,6 @@
       "translation": "推理",
       "sources": [
         "app/src/ui/preferences/copilot-model-selection-info.tsx"
-      ]
-    },
-    {
-      "text": "Reasoning effort",
-      "translation": "推理强度",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-model-dialog.tsx"
       ]
     },
     {
@@ -6425,20 +4894,6 @@
       "translation": "最近使用",
       "sources": [
         "app/src/ui/repositories-list/repositories-list.tsx"
-      ]
-    },
-    {
-      "text": "Recent branches",
-      "translation": "最近使用的分支",
-      "sources": [
-        "app/src/ui/branches/branch-list.tsx"
-      ]
-    },
-    {
-      "text": "Recycle Bin",
-      "translation": "回收站",
-      "sources": [
-        "app/src/ui/lib/context-menu.ts"
       ]
     },
     {
@@ -6519,34 +4974,6 @@
       ]
     },
     {
-      "text": "Remove alias",
-      "translation": "移除别名",
-      "sources": [
-        "app/src/ui/repositories-list/repository-list-item-context-menu.ts"
-      ]
-    },
-    {
-      "text": "Remove co-authors",
-      "translation": "移除共同作者",
-      "sources": [
-        "app/src/ui/changes/commit-message.tsx"
-      ]
-    },
-    {
-      "text": "Remove custom provider",
-      "translation": "移除自定义提供商",
-      "sources": [
-        "app/src/ui/copilot/confirm-delete-byok-provider-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Remove repository",
-      "translation": "移除仓库",
-      "sources": [
-        "app/src/ui/remove-repository/confirm-remove-repository.tsx"
-      ]
-    },
-    {
       "text": "Remove…",
       "translation": "移除…",
       "sources": [
@@ -6591,20 +5018,6 @@
       ]
     },
     {
-      "text": "Rename branch",
-      "translation": "重命名分支",
-      "sources": [
-        "app/src/ui/rename-branch/rename-branch-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Rename worktree",
-      "translation": "重命名工作树",
-      "sources": [
-        "app/src/ui/worktrees/rename-worktree-dialog.tsx"
-      ]
-    },
-    {
       "text": "Rename…",
       "translation": "重命名…",
       "sources": [
@@ -6625,41 +5038,6 @@
       "translation": "重新排列 ",
       "sources": [
         "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": "Reorder commit",
-      "translation": "重新排列提交",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": "Reorder commits",
-      "translation": "重新排列提交",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": "Report issue…",
-      "translation": "报告问题…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Repository &list",
-      "translation": "仓库列表(&L)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Repository &settings…",
-      "translation": "仓库设置(&S)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
     {
@@ -6687,13 +5065,6 @@
       ]
     },
     {
-      "text": "Repository settings",
-      "translation": "仓库设置",
-      "sources": [
-        "app/src/ui/repository-settings/repository-settings.tsx"
-      ]
-    },
-    {
       "text": "Repository sidebar",
       "translation": "仓库侧边栏",
       "sources": [
@@ -6708,13 +5079,6 @@
       ]
     },
     {
-      "text": "Request timeout (seconds)",
-      "translation": "请求超时（秒）",
-      "sources": [
-        "app/src/ui/copilot/edit-byok-provider-dialog.tsx"
-      ]
-    },
-    {
       "text": "Request timeout must be a positive number of seconds.",
       "translation": "请求超时必须是正数，单位为秒。",
       "sources": [
@@ -6726,27 +5090,6 @@
       "translation": "请求更改",
       "sources": [
         "app/src/ui/notifications/pull-request-review-helpers.ts"
-      ]
-    },
-    {
-      "text": "Reset to commit",
-      "translation": "重置到提交",
-      "sources": [
-        "app/src/ui/reset/warning-before-reset.tsx"
-      ]
-    },
-    {
-      "text": "Reset to commit…",
-      "translation": "重置到提交…",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": "Reset zoom",
-      "translation": "重置缩放",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
     {
@@ -6849,27 +5192,6 @@
       ]
     },
     {
-      "text": "Retry clone",
-      "translation": "重试克隆",
-      "sources": [
-        "app/src/ui/app-error.tsx"
-      ]
-    },
-    {
-      "text": "Return to in progress tutorial",
-      "translation": "继续未完成的教程",
-      "sources": [
-        "app/src/ui/no-repositories/no-repositories-view.tsx"
-      ]
-    },
-    {
-      "text": "Revert changes in commit",
-      "translation": "还原此提交的更改",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
       "text": "Revert progress button",
       "translation": "还原进度按钮",
       "sources": [
@@ -6933,13 +5255,6 @@
       ]
     },
     {
-      "text": "S&how logs in Explorer",
-      "translation": "在文件资源管理器中显示日志(&H)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Save",
       "translation": "保存",
       "sources": [
@@ -6993,20 +5308,6 @@
       ]
     },
     {
-      "text": "Select &all",
-      "translation": "全选(&A)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Select a repository",
-      "translation": "选择仓库",
-      "sources": [
-        "app/src/ui/app.tsx"
-      ]
-    },
-    {
       "text": "Select a single commit or a range of consecutive commits to view a diff.",
       "translation": "选择单个提交或一组连续提交来查看差异。",
       "sources": [
@@ -7014,24 +5315,10 @@
       ]
     },
     {
-      "text": "Select all",
-      "translation": "全选",
-      "sources": [
-        "app/src/ui/diff/side-by-side-diff.tsx"
-      ]
-    },
-    {
       "text": "Select an editor",
       "translation": "选择编辑器",
       "sources": [
         "app/src/ui/open-with-external-editor/open-with-external-editor.tsx"
-      ]
-    },
-    {
-      "text": "Select branch to compare…",
-      "translation": "选择要比较的分支…",
-      "sources": [
-        "app/src/ui/history/compare.tsx"
       ]
     },
     {
@@ -7078,38 +5365,10 @@
       ]
     },
     {
-      "text": "Set spellcheck to English",
-      "translation": "将拼写检查设为英语",
-      "sources": [
-        "app/src/main-process/menu/build-spell-check-menu.ts"
-      ]
-    },
-    {
-      "text": "Set spellcheck to system language",
-      "translation": "将拼写检查设为系统语言",
-      "sources": [
-        "app/src/main-process/menu/build-spell-check-menu.ts"
-      ]
-    },
-    {
       "text": "Shell",
       "translation": "终端",
       "sources": [
         "app/src/ui/preferences/integrations.tsx",
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Shell to use when loading environment",
-      "translation": "用于加载环境变量的终端",
-      "sources": [
-        "app/src/ui/preferences/git.tsx"
-      ]
-    },
-    {
-      "text": "Sho&w stashed changes",
-      "translation": "显示暂存更改(&W)",
-      "sources": [
         "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
@@ -7163,34 +5422,6 @@
       ]
     },
     {
-      "text": "Show diff",
-      "translation": "显示差异",
-      "sources": [
-        "app/src/ui/diff/index.tsx"
-      ]
-    },
-    {
-      "text": "Show in E&xplorer",
-      "translation": "在文件资源管理器中显示(&X)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Show in Explorer",
-      "translation": "在文件资源管理器中显示",
-      "sources": [
-        "app/src/ui/lib/context-menu.ts"
-      ]
-    },
-    {
-      "text": "Show keyboard shortcuts",
-      "translation": "查看键盘快捷键",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Show Less Locations",
       "translation": "显示更少位置",
       "sources": [
@@ -7223,13 +5454,6 @@
       "translation": "显示空白字符更改？",
       "sources": [
         "app/src/ui/diff/whitespace-hint-popover.tsx"
-      ]
-    },
-    {
-      "text": "Show worktrees",
-      "translation": "显示工作树",
-      "sources": [
-        "app/src/ui/repositories-list/repository-list-item-context-menu.ts"
       ]
     },
     {
@@ -7295,13 +5519,6 @@
       "sources": [
         "app/src/ui/lib/authentication-form.tsx",
         "app/src/ui/sign-in/sign-in.tsx"
-      ]
-    },
-    {
-      "text": "Sign into",
-      "translation": "登录",
-      "sources": [
-        "app/src/ui/preferences/accounts.tsx"
       ]
     },
     {
@@ -7404,13 +5621,6 @@
       ]
     },
     {
-      "text": "Squas&h and merge into current branch…",
-      "translation": "压缩并合并到当前分支(&H)…",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Squash",
       "translation": "压缩",
       "sources": [
@@ -7475,27 +5685,6 @@
       "translation": "开始教程",
       "sources": [
         "app/src/ui/no-repositories/create-tutorial-repository-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Stash all changes",
-      "translation": "暂存所有更改",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
-      ]
-    },
-    {
-      "text": "Stash all changes…",
-      "translation": "暂存所有更改…",
-      "sources": [
-        "app/src/ui/changes/filter-changes-list.tsx"
-      ]
-    },
-    {
-      "text": "Stash changes and continue",
-      "translation": "暂存更改并继续",
-      "sources": [
-        "app/src/ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx"
       ]
     },
     {
@@ -7605,13 +5794,6 @@
       ]
     },
     {
-      "text": "Switch branch",
-      "translation": "切换分支",
-      "sources": [
-        "app/src/ui/stash-changes/stash-and-switch-branch-dialog.tsx"
-      ]
-    },
-    {
       "text": "switch branches",
       "translation": "切换分支",
       "sources": [
@@ -7623,24 +5805,6 @@
       "translation": "切换为手动处理",
       "sources": [
         "app/src/ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Switch to pull request",
-      "translation": "切换到拉取请求",
-      "sources": [
-        "app/src/ui/notifications/pull-request-checks-failed.tsx",
-        "app/src/ui/notifications/pull-request-review.tsx",
-        "app/src/ui/notifications/pull-request-comment.tsx"
-      ]
-    },
-    {
-      "text": "Switch to repository and pull request",
-      "translation": "切换到仓库和拉取请求",
-      "sources": [
-        "app/src/ui/notifications/pull-request-checks-failed.tsx",
-        "app/src/ui/notifications/pull-request-review.tsx",
-        "app/src/ui/notifications/pull-request-comment.tsx"
       ]
     },
     {
@@ -8017,13 +6181,6 @@
       ]
     },
     {
-      "text": "This directory contains a README.md file already. Checking\r\n          this box will result in the existing file being overwritten.",
-      "translation": "此目录已有 README.md 文件。勾选此项将覆盖现有文件。",
-      "sources": [
-        "app/src/ui/add-repository/create-repository.tsx"
-      ]
-    },
-    {
       "text": "This directory does not appear to be a Git repository.",
       "translation": "此目录不是 Git 仓库。",
       "sources": [
@@ -8165,13 +6322,6 @@
       ]
     },
     {
-      "text": "Time format",
-      "translation": "时间格式",
-      "sources": [
-        "app/src/ui/preferences/appearance.tsx"
-      ]
-    },
-    {
       "text": "Timed out",
       "translation": "已超时",
       "sources": [
@@ -8229,24 +6379,10 @@
       ]
     },
     {
-      "text": "Toggle &full screen",
-      "translation": "切换全屏(&F)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Toggle password visibility",
       "translation": "切换密码可见性",
       "sources": [
         "app/src/ui/lib/password-text-box.tsx"
-      ]
-    },
-    {
-      "text": "Trust repository",
-      "translation": "信任仓库",
-      "sources": [
-        "app/src/ui/missing-repository.tsx"
       ]
     },
     {
@@ -8278,13 +6414,6 @@
       ]
     },
     {
-      "text": "Unable to locate Git",
-      "translation": "无法找到 Git",
-      "sources": [
-        "app/src/ui/install-git/install.tsx"
-      ]
-    },
-    {
       "text": "Unable to merge unrelated histories in this repository",
       "translation": "无法合并此仓库中不相关的历史",
       "sources": [
@@ -8293,24 +6422,10 @@
       ]
     },
     {
-      "text": "Unable to open external editor",
-      "translation": "无法打开外部编辑器",
-      "sources": [
-        "app/src/ui/editor/editor-error.tsx"
-      ]
-    },
-    {
       "text": "Unable to open file ",
       "translation": "无法打开文件 ",
       "sources": [
         "app/src/ui/lib/open-file.ts"
-      ]
-    },
-    {
-      "text": "Unable to open shell",
-      "translation": "无法打开终端",
-      "sources": [
-        "app/src/ui/shell/shell-error.tsx"
       ]
     },
     {
@@ -8376,13 +6491,6 @@
       ]
     },
     {
-      "text": "Undo commit…",
-      "translation": "撤销提交…",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
       "text": "Undo is disabled while the repository is being updated",
       "translation": "更新仓库时无法撤销",
       "sources": [
@@ -8435,13 +6543,6 @@
       ]
     },
     {
-      "text": "Untrusted server",
-      "translation": "不受信任的服务器",
-      "sources": [
-        "app/src/ui/untrusted-certificate/untrusted-certificate.tsx"
-      ]
-    },
-    {
       "text": "Update",
       "translation": "更新",
       "sources": [
@@ -8453,34 +6554,6 @@
       "translation": "更新 ",
       "sources": [
         "app/src/ui/changes/filter-changes-list.tsx"
-      ]
-    },
-    {
-      "text": "Update email",
-      "translation": "更新邮箱",
-      "sources": [
-        "app/src/ui/changes/commit-message-avatar.tsx"
-      ]
-    },
-    {
-      "text": "Update existing filters",
-      "translation": "更新现有筛选器",
-      "sources": [
-        "app/src/ui/lfs/attribute-mismatch.tsx"
-      ]
-    },
-    {
-      "text": "Update existing Git LFS filters?",
-      "translation": "更新现有 Git LFS 筛选器？",
-      "sources": [
-        "app/src/ui/lfs/attribute-mismatch.tsx"
-      ]
-    },
-    {
-      "text": "Upstream already exists",
-      "translation": "上游远程已存在",
-      "sources": [
-        "app/src/ui/upstream-already-exists/upstream-already-exists.tsx"
       ]
     },
     {
@@ -8670,13 +6743,6 @@
       ]
     },
     {
-      "text": "View &pull request on GitHub",
-      "translation": "在 GitHub 上查看拉取请求(&P)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "View all release notes",
       "translation": "查看所有发行说明",
       "sources": [
@@ -8688,13 +6754,6 @@
       "translation": "查看此分支的所有规则集。",
       "sources": [
         "app/src/ui/repository-rules/repo-rules-failure-list.tsx"
-      ]
-    },
-    {
-      "text": "View branch on GitHub",
-      "translation": "在 GitHub 上查看分支",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
     {
@@ -8882,13 +6941,6 @@
       ]
     },
     {
-      "text": "Wor&ktrees list",
-      "translation": "工作树列表(&K)",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "Work on an existing project in GitHub Desktop",
       "translation": "在 GitHub Desktop 中处理现有项目",
       "sources": [
@@ -8897,13 +6949,6 @@
     },
     {
       "text": "worktree name",
-      "translation": "工作树名称",
-      "sources": [
-        "app/src/ui/worktrees/add-worktree-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Worktree name",
       "translation": "工作树名称",
       "sources": [
         "app/src/ui/worktrees/add-worktree-dialog.tsx"
@@ -8945,13 +6990,6 @@
         "app/src/ui/invalidated-token/invalidated-token.tsx",
         "app/src/ui/ssh/add-ssh-host.tsx",
         "app/src/ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx"
-      ]
-    },
-    {
-      "text": "Yes, commit files",
-      "translation": "是，提交文件",
-      "sources": [
-        "app/src/ui/merge-conflicts/commit-conflicts-warning.tsx"
       ]
     },
     {
@@ -9195,31 +7233,10 @@
       ]
     },
     {
-      "text": "Your repositories",
-      "translation": "你的仓库",
-      "sources": [
-        "app/src/ui/clone-repository/cloneable-repository-filter-list.tsx"
-      ]
-    },
-    {
       "text": "your username and password",
       "translation": "你的用户名和密码",
       "sources": [
         "app/src/ui/generic-git-auth/generic-git-auth.tsx"
-      ]
-    },
-    {
-      "text": "Zoom in",
-      "translation": "放大",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
-      "text": "Zoom out",
-      "translation": "缩小",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
       ]
     },
     {
@@ -9290,13 +7307,6 @@
     {
       "text": " rule",
       "translation": " 条规则",
-      "sources": [
-        "app/src/ui/repository-rules/repo-rules-failure-list.tsx"
-      ]
-    },
-    {
-      "text": "rules",
-      "translation": "条规则",
       "sources": [
         "app/src/ui/repository-rules/repo-rules-failure-list.tsx"
       ]
@@ -10068,13 +8078,6 @@
     {
       "text": ". You can change your preferred editor in",
       "translation": "。可以在以下位置更改首选编辑器：",
-      "sources": [
-        "app/src/ui/tutorial/tutorial-panel.tsx"
-      ]
-    },
-    {
-      "text": "options",
-      "translation": "选项",
       "sources": [
         "app/src/ui/tutorial/tutorial-panel.tsx"
       ]
@@ -11729,13 +9732,6 @@
       ]
     },
     {
-      "text": "single ",
-      "translation": "单个 ",
-      "sources": [
-        "app/src/ui/check-runs/ci-check-run-rerun-dialog.tsx"
-      ]
-    },
-    {
       "text": "Failed to discard changes to ",
       "translation": "无法放弃以下文件的更改：",
       "sources": [
@@ -11989,13 +9985,6 @@
       ]
     },
     {
-      "text": "Remove missing worktree",
-      "translation": "移除已丢失的工作树",
-      "sources": [
-        "app/src/ui/worktrees/delete-worktree-dialog.tsx"
-      ]
-    },
-    {
       "text": "The folder for the worktree ",
       "translation": "工作树的文件夹 ",
       "sources": [
@@ -12073,25 +10062,11 @@
       ]
     },
     {
-      "text": "external editor",
-      "translation": "外部编辑器",
-      "sources": [
-        "app/src/main-process/menu/build-default-menu.ts"
-      ]
-    },
-    {
       "text": "added",
       "translation": "新增的",
       "sources": [
         "app/src/ui/diff/side-by-side-diff.tsx",
         "app/src/ui/diff/side-by-side-diff-row.tsx"
-      ]
-    },
-    {
-      "text": "removed",
-      "translation": "删除的",
-      "sources": [
-        "app/src/ui/diff/side-by-side-diff.tsx"
       ]
     },
     {
@@ -12303,27 +10278,6 @@
       "translation": "重新加载详情",
       "sources": [
         "app/src/ui/preferences/test-token-expiration-dialog.tsx"
-      ]
-    },
-    {
-      "text": "Command Line Tool",
-      "translation": "命令行工具",
-      "sources": [
-        "app/src/main-process/menu/build-test-menu.ts"
-      ]
-    },
-    {
-      "text": "Install",
-      "translation": "安装",
-      "sources": [
-        "app/src/main-process/menu/build-test-menu.ts"
-      ]
-    },
-    {
-      "text": "Uninstall",
-      "translation": "卸载",
-      "sources": [
-        "app/src/main-process/menu/build-test-menu.ts"
       ]
     },
     {
@@ -12554,13 +10508,6 @@
       ]
     },
     {
-      "text": "Arm64 banner",
-      "translation": "Arm64 横幅",
-      "sources": [
-        "app/src/main-process/menu/build-test-menu.ts"
-      ]
-    },
-    {
       "text": "Reorder Successful",
       "translation": "重排成功",
       "sources": [
@@ -12600,13 +10547,6 @@
       "translation": "显示错误对话框",
       "sources": [
         "app/src/main-process/menu/build-test-menu.ts"
-      ]
-    },
-    {
-      "text": "Unrecoverable error",
-      "translation": "不可恢复的错误",
-      "sources": [
-        "app/src/main-process/show-uncaught-exception.ts"
       ]
     },
     {
@@ -12720,13 +10660,6 @@
       "translation": "测试通知",
       "sources": [
         "app/src/ui/test-notifications/test-notifications.tsx"
-      ]
-    },
-    {
-      "text": "Unknown co-authors",
-      "translation": "未知的共同作者",
-      "sources": [
-        "app/src/ui/unknown-authors/unknown-authors-dialog.tsx"
       ]
     },
     {
@@ -12935,13 +10868,6 @@
       ]
     },
     {
-      "text": "Refreshing repository",
-      "translation": "正在刷新仓库",
-      "sources": [
-        "app/src/lib/stores/app-store.ts"
-      ]
-    },
-    {
       "text": "Checking out",
       "translation": "正在检出",
       "sources": [
@@ -12971,14 +10897,6 @@
         "app/src/ui/multi-commit-operation/base-rebase.tsx",
         "app/src/ui/open-pull-request/open-pull-request-header.tsx",
         "app/src/ui/dispatcher/dispatcher.ts"
-      ]
-    },
-    {
-      "text": " alias",
-      "translation": " 别名",
-      "sources": [
-        "app/src/ui/repositories-list/repository-list-item-context-menu.ts",
-        "app/src/ui/change-repository-alias/change-repository-alias-dialog.tsx"
       ]
     },
     {
@@ -13021,13 +10939,6 @@
       "translation": " 删除",
       "sources": [
         "app/src/ui/diff/side-by-side-diff-row.tsx"
-      ]
-    },
-    {
-      "text": " line",
-      "translation": " 行",
-      "sources": [
-        "app/src/ui/diff/side-by-side-diff.tsx"
       ]
     },
     {
@@ -13111,13 +11022,6 @@
     {
       "text": " tag",
       "translation": " 个标签",
-      "sources": [
-        "app/src/ui/history/commit-list.tsx"
-      ]
-    },
-    {
-      "text": " commits…",
-      "translation": " 个提交…",
       "sources": [
         "app/src/ui/history/commit-list.tsx"
       ]
@@ -13312,13 +11216,6 @@
       ]
     },
     {
-      "text": " failed",
-      "translation": " 失败",
-      "sources": [
-        "app/src/ui/hook-failed/hook-failed.tsx"
-      ]
-    },
-    {
       "text": "Test Error - to use default error handler",
       "translation": "测试错误：使用默认错误处理程序",
       "sources": [
@@ -13377,13 +11274,6 @@
     {
       "text": "kind contributor",
       "translation": "热心贡献者",
-      "sources": [
-        "app/src/ui/lib/test-ui-components/test-ui-components.ts"
-      ]
-    },
-    {
-      "text": "Could not find executable for 'Command Prompt' at path 'some/invalid/path'.  Please open Options and select an available shell.",
-      "translation": "无法在路径“some/invalid/path”找到“命令提示符”的可执行文件。请打开选项并选择可用终端。",
       "sources": [
         "app/src/ui/lib/test-ui-components/test-ui-components.ts"
       ]
@@ -13797,13 +11687,6 @@
       ]
     },
     {
-      "text": "Repository settings…",
-      "translation": "仓库设置…",
-      "sources": [
-        "app/src/ui/repositories-list/repository-list-item-context-menu.ts"
-      ]
-    },
-    {
       "text": "Unassociated",
       "translation": "未关联",
       "sources": [
@@ -14200,13 +12083,6 @@
       "translation": "添加 GitHub.com 账户",
       "sources": [
         "app/src/ui/preferences/accounts.tsx"
-      ]
-    },
-    {
-      "text": "Choose an account…",
-      "translation": "选择账户…",
-      "sources": [
-        "app/src/ui/account-picker.tsx"
       ]
     },
     {
