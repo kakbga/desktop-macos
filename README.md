@@ -104,7 +104,7 @@ dist/
 
 生成器会输出本次匹配的文案数、替换处数和待审核候选数，详细结果见包内的 `translation-report.json`。
 
-下载脚本默认从 GitHub 获取官方安装包；如果本机已有官方 zip，放到 `work/upstream/版本号/GitHub.Desktop-arm64.zip` 和 `GitHub.Desktop-x64.zip`，大小匹配时会跳过下载。需要代理时设置 `HTTPS_PROXY`，Windows 下也会自动读取系统代理设置。
+下载脚本默认从 GitHub 官方 release 下载最新 macOS 包；如果本机已有官方 zip，放到 `work/upstream/GitHub.Desktop-arm64.zip` 和 `GitHub.Desktop-x64.zip`，脚本会直接复用。需要代理时自行配置 `HTTPS_PROXY`，脚本不做额外处理。
 
 ## 审核和补充翻译
 
