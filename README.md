@@ -53,18 +53,7 @@ macOS 版有 Apple 芯片（arm64）和 Intel（x64）两个官方安装包。�
 
 安装脚本会校验版本、架构和原文件哈希，并在替换前把原版文件备份到 `Contents/Resources/app/.zh-cn-backup`。更新同一版本的汉化时，先运行旧包的 `restore.command`，再运行新包的 `install.command`。不要混用不同版本或不同架构的包。
 
-从网上下载的 zip 解压后，`install.command` 可能带隔离属性或被 Gatekeeper 拦截。如果双击没有反应或提示“Apple 无法验证”，在该目录的终端直接执行：
-
-```bash
-bash install.sh
-```
-
-或者先去掉隔离属性再双击：
-
-```bash
-xattr -dr com.apple.quarantine .
-chmod +x install.command restore.command
-```
+从网上下载的 zip 解压后，`install.command` 可能带隔离属性被 Gatekeeper 拦截。双击后如果提示“Apple 无法验证”，打开“系统设置 → 隐私与安全性”，在下方找到被拦截的 `install.command`，点“仍要打开”，然后重新双击即可。
 
 如果 GitHub Desktop 装在 `/Applications` 之外，可以用环境变量指定：
 
