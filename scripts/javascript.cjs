@@ -103,6 +103,15 @@ function eligible(node, parent, ancestors, origin) {
   return /^app\/src\/ui\//.test(origin.source) || /^app\/src\/(?:lib\/menu|main-process\/menu)/.test(origin.source) || translatedDisplaySources.has(origin.source)
 }
 
+function displayField(node, parent, ancestors) {
+  const property = [parent, ...ancestors.slice().reverse()].find(n =>
+    n?.type === 'Property' && (n.value === node || n.value?.start <= node.start && n.value?.end >= node.end),
+  )
+  if (!property) return null
+  const key = property.key.name ?? property.key.value
+  return displayKeys.has(key) ? key : null
+}
+
 function candidates(source, mapPath) {
   const lookup = sourceLookup(mapPath)
   const list = []
@@ -112,7 +121,7 @@ function candidates(source, mapPath) {
     // JSX text is sometimes explicitly unmapped. Its enclosing JSX call still
     // identifies the original component; never infer scope from adjacent text.
     const origin = lookup(node.loc.start) || (parent?.loc ? lookup(parent.loc.start) : null)
-    if (eligible(node, parent, ancestors, origin)) list.push({ node, value: node.type === 'TemplateElement' ? node.value.cooked : node.value, origin, parent, ancestors, displayFragment: displayFragment(node, parent, ancestors) })
+    if (eligible(node, parent, ancestors, origin)) list.push({ node, value: node.type === 'TemplateElement' ? node.value.cooked : node.value, origin, parent, ancestors, displayFragment: displayFragment(node, parent, ancestors), displayField: displayField(node, parent, ancestors) })
   })
   return { ast, list }
 }
