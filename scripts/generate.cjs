@@ -132,12 +132,12 @@ function pendingCandidate(value, origin, displayFragment) {
 function patch(source, mapFile, dictionary) {
   const { ast, list } = candidates(source, mapFile)
   const edits = [], pending = new Map(), applied = new Map()
-  for (const { node, value, origin, ancestors, displayFragment } of list) {
+  for (const { node, value, origin, ancestors, displayFragment, displayField } of list) {
     const entry = dictionary.get(value)
     if (!entry || !entry.sources.includes(origin.source)) {
       if (pendingCandidate(value, origin, displayFragment)) {
         const key = `${origin.source}\0${value}`
-        if (!pending.has(key)) pending.set(key, { text: value, source: origin.source, line: origin.line })
+        if (!pending.has(key)) pending.set(key, { text: value, source: origin.source, line: origin.line, displayFragment, displayField: displayField ?? null })
       }
       continue
     }
