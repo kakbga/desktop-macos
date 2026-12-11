@@ -27,7 +27,7 @@ Electron 的内置菜单角色（`Window`、`Help`、`Minimize`、`Zoom`、`Serv
 
 ## 两个架构
 
-macOS 版有 Apple 芯片（arm64）和 Intel（x64）两个官方安装包。两个安装包里的文件并不完全相同，3.7.2 实测结果：
+macOS 版有 Apple 芯片（arm64）和 Intel（x64）两个官方安装包。两个安装包里的文件并不完全相同，以3.7.2 为例实测结果：
 
 | 文件 | arm64 | x64 | 是否相同 |
 | --- | ---: | ---: | --- |
