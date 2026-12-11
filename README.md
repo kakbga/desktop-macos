@@ -1,6 +1,6 @@
 # GitHub Desktop macOS 简体中文汉化工具
 
-[![GitHub Desktop 3.7.2](https://img.shields.io/badge/GitHub_Desktop-3.7.2-blue)](https://github.com/kakbga/desktop-macos/releases/tag/desktop-3.7.2-zh-CN)
+[![GitHub Desktop 4.0.0](https://img.shields.io/badge/GitHub_Desktop-4.0.0-blue)](https://github.com/kakbga/desktop-macos/releases/tag/desktop-4.0.0-zh-CN)
 [![GitHub Actions](https://img.shields.io/github/actions/workflow/status/kakbga/desktop-macos/update-language-pack.yml?branch=main&label=GitHub%20Actions&logo=github)](https://github.com/kakbga/desktop-macos/actions/workflows/update-language-pack.yml)
 [![MIT License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933)](https://nodejs.org/zh-cn/download)
@@ -16,10 +16,10 @@ Electron 的内置菜单角色（`Window`、`Help`、`Minimize`、`Zoom`、`Serv
 <!-- localization-stats:start -->
 | 项目 | 数量 |
 | --- | ---: |
-| 匹配的不同文案 | 1963 条 |
-| 实际文本替换 | 2519 处 |
-| 待审核候选 | 141 条 |
-| 目标版本 | 3.7.2 |
+| 匹配的不同文案 | 1951 条 |
+| 实际文本替换 | 2507 处 |
+| 待审核候选 | 215 条 |
+| 目标版本 | 4.0.0 |
 | 支持架构 | arm64 / x64 |
 <!-- localization-stats:end -->
 
@@ -68,7 +68,8 @@ APP_PATH="$HOME/Applications/GitHub Desktop.app" ./install.sh
 <!-- localization-history:start -->
 | GitHub Desktop 版本 | 下载 |
 | --- | --- |
-| 3.7.2（最新） | [arm64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.2-zh-CN/GitHubDesktop-3.7.2-zh-CN-macos-arm64.zip) / [x64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.2-zh-CN/GitHubDesktop-3.7.2-zh-CN-macos-x64.zip) |
+| 4.0.0（最新） | [arm64](https://github.com/kakbga/desktop-macos/releases/download/desktop-4.0.0-zh-CN/GitHubDesktop-4.0.0-zh-CN-macos-arm64.zip) / [x64](https://github.com/kakbga/desktop-macos/releases/download/desktop-4.0.0-zh-CN/GitHubDesktop-4.0.0-zh-CN-macos-x64.zip) |
+| 3.7.2 | [arm64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.2-zh-CN/GitHubDesktop-3.7.2-zh-CN-macos-arm64.zip) / [x64](https://github.com/kakbga/desktop-macos/releases/download/desktop-3.7.2-zh-CN/GitHubDesktop-3.7.2-zh-CN-macos-x64.zip) |
 <!-- localization-history:end -->
 
 ## 签名与自动更新
