@@ -20,6 +20,10 @@ arm64="$(node -p "require('./${source}').arm64")"
 x64="$(node -p "require('./${source}').x64")"
 
 node scripts/generate.cjs --app "${arm64}" --arch arm64
+node scripts/translate-ui-candidates.cjs --pending "dist/app-${version}-arm64/pending-ui-strings.json"
+# The auto-translator updates the shared dictionary; regenerate both architectures
+# so the published packages and their reports include the new translations.
+node scripts/generate.cjs --app "${arm64}" --arch arm64
 node scripts/generate.cjs --app "${x64}" --arch x64
 
 for arch in arm64 x64; do
