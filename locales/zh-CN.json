@@ -14570,6 +14570,13 @@
       "sources": [
         "app/src/ui/preferences/integrations.tsx"
       ]
+    },
+    {
+      "text": "The account used for GitHub API requests and HTTPS authentication.",
+      "translation": "用于 GitHub API 请求和 HTTPS 身份验证的账户。",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ]
     }
   ]
 }

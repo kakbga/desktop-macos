@@ -16,9 +16,9 @@ Electron 的内置菜单角色（`Window`、`Help`、`Minimize`、`Zoom`、`Serv
 <!-- localization-stats:start -->
 | 项目 | 数量 |
 | --- | ---: |
-| 匹配的不同文案 | 2010 条 |
-| 实际文本替换 | 2581 处 |
-| 待审核候选 | 146 条 |
+| 匹配的不同文案 | 2011 条 |
+| 实际文本替换 | 2582 处 |
+| 待审核候选 | 145 条 |
 | 目标版本 | 4.0.0 |
 | 支持架构 | arm64 / x64 |
 <!-- localization-stats:end -->
