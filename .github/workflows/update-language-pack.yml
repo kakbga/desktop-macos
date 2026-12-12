@@ -63,6 +63,19 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Run script tests and syntax checks
+        if: steps.version-check.outputs.skip != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm test
+          bash -n generate.sh generate-latest.sh scripts/mac/*.sh scripts/mac/*.command
+          node --check scripts/download-latest.cjs
+          node --check scripts/generate.cjs
+          node --check scripts/javascript.cjs
+          node --check scripts/translate-ui-candidates.cjs
+          node --check scripts/update-stats.cjs
+
       - name: Download official packages and generate
         if: steps.version-check.outputs.skip != 'true'
         shell: bash

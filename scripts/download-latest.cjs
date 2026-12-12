@@ -8,8 +8,8 @@ const projectRoot = path.resolve(__dirname, '..')
 const latest = 'https://github.com/desktop/desktop/releases/latest/download'
 const assets = { arm64: 'GitHub.Desktop-arm64.zip', x64: 'GitHub.Desktop-x64.zip' }
 
-function download(url, target) {
-  if (fs.existsSync(target) && fs.statSync(target).size > 0) {
+function download(url, target, force) {
+  if (!force && fs.existsSync(target) && fs.statSync(target).size > 0) {
     console.log(`已存在，跳过下载：${target}`)
     return
   }
@@ -41,13 +41,14 @@ function main() {
   const args = process.argv.slice(2)
   const outputIndex = args.indexOf('--output')
   const output = path.resolve(outputIndex >= 0 ? args[outputIndex + 1] : path.join(projectRoot, 'work', 'upstream'))
+  const force = args.includes('--force')
   fs.mkdirSync(output, { recursive: true })
 
   const result = {}
   for (const [arch, name] of Object.entries(assets)) {
     const zip = path.join(output, name)
     console.log(`下载 ${name}…`)
-    download(`${latest}/${name}`, zip)
+    download(`${latest}/${name}`, zip, force)
     result[arch] = extract(zip, path.join(output, arch))
   }
 

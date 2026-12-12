@@ -209,7 +209,7 @@ function packageReadme({ manifest, unique, occurrences }) {
     '- 汉化会修改 GitHub Desktop.app 内的文件，可能破坏其代码签名；安装脚本会尝试 ad-hoc 重新签名。',
     '- GitHub Desktop 自动更新会覆盖汉化，更新后需要用对应版本的包重新安装。',
     '',
-  ].join('\r\n')
+  ].join('\n')
 }
 
 function generate({ app, output, arch, dictionaryPath = path.join(projectRoot, 'locales', 'zh-CN.json') }) {
@@ -284,4 +284,4 @@ function main() {
   generate({ app: options.app || defaultAppPath(), output: options.output || path.join(projectRoot,'dist'), dictionaryPath: options.dictionary, arch: options.arch })
 }
 if (require.main === module) { try { main() } catch (error) { console.error(`生成失败：${error.message}`); process.exitCode = 1 } }
-module.exports = { generate, patch, resolveApp, loadDictionary, compareVersions, detectArch }
+module.exports = { generate, patch, resolveApp, loadDictionary, compareVersions, detectArch, localizeMenuRoles, packageReadme }

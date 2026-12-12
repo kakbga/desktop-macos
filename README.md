@@ -51,7 +51,7 @@ macOS 版有 Apple 芯片（arm64）和 Intel（x64）两个官方安装包。�
 3. 双击 `install.command` 安装；如果提示无法执行，在该目录的终端里运行 `chmod +x install.command` 后再双击。
 4. 恢复英文界面：双击同一文件夹里的 `restore.command`。
 
-安装脚本会校验版本、架构和原文件哈希，并在替换前把原版文件备份到 `Contents/Resources/app/.zh-cn-backup`。更新同一版本的汉化时，先运行旧包的 `restore.command`，再运行新包的 `install.command`。不要混用不同版本或不同架构的包。
+安装脚本会校验版本、架构和原文件哈希，并在替换前把原版文件备份到 `Contents/Resources/app/.zh-cn-backup`。架构校验读取的是 App 自身二进制（`lipo`），不是当前系统架构，所以在 Apple 芯片上通过 Rosetta 运行 x64 版时也能安装对应的 x64 包。更新同一版本的汉化时，先运行旧包的 `restore.command`，再运行新包的 `install.command`。不要混用不同版本或不同架构的包。
 
 从网上下载的 zip 解压后，`install.command` 可能带隔离属性被 Gatekeeper 拦截。双击后如果提示“Apple 无法验证”，打开“系统设置 → 隐私与安全性”，在下方找到被拦截的 `install.command`，点“仍要打开”，然后重新双击即可。
 
@@ -85,6 +85,20 @@ GitHub Actions 每天北京时间 8:00 检查 GitHub Desktop 官方最新稳定�
 工作流在 macOS runner 上执行 `generate-latest.sh`：`scripts/download-latest.cjs` 下载官方两个架构的 zip，只解出 `Contents/Resources/app`，生成后打包成 `GitHubDesktop-版本号-zh-CN-macos-架构.zip`，最后用 `scripts/update-stats.cjs` 同步本文件的统计和历史版本。
 
 [查看 Actions 运行记录](https://github.com/kakbga/desktop-macos/actions/workflows/update-language-pack.yml) · [查看 Releases](https://github.com/kakbga/desktop-macos/releases)
+
+## 自动翻译（DeepL）
+
+工作流在生成候选后会调用 `scripts/translate-ui-candidates.cjs`，把 source map 判定为渲染文案的候选交给 DeepL，写入词典后重新生成 arm64 和 x64 两个包。
+
+使用前在仓库 **Settings → Secrets and variables → Actions** 新建 `DEEPL_AUTH_KEY`。以 `:fx` 结尾的免费版 Key 走 `api-free.deepl.com`，其他 Key 走 `api.deepl.com`；也可以用 `DEEPL_API_URL` 指定端点。没有配置时只记录 warning 并跳过，不影响打包。
+
+只翻译 `app/src/ui` 下、确实会渲染到界面的字符串；日志、报错、代码片段、文件名、快捷键和产品名会被过滤。译文写入前会校验空译文、未翻译、不含中文和产品名被改动的情况，不通过的候选继续留在待审核清单。自动生成的新词条带 `"auto": true` 标记，已有词条只补充来源，不覆盖人工译文。
+
+本地可以对某个包的候选单独运行：
+
+```bash
+node scripts/translate-ui-candidates.cjs --pending dist/app-版本号-架构/pending-ui-strings.json
+```
 
 ## 本地构建
 
@@ -128,11 +142,13 @@ dist/
 
 生成器会输出本次匹配的文案数、替换处数和待审核候选数，详细结果见包内的 `translation-report.json`。
 
-下载脚本默认从 GitHub 官方 release 下载最新 macOS 包；如果本机已有官方 zip，放到 `work/upstream/GitHub.Desktop-arm64.zip` 和 `GitHub.Desktop-x64.zip`，脚本会直接复用。需要代理时自行配置 `HTTPS_PROXY`，脚本不做额外处理。
+修改脚本后可以运行 `npm test` 验证候选筛选、菜单补标签、统计更新等逻辑；工作流也会在生成前跑一遍测试和 `bash -n` 语法检查。
+
+下载脚本默认从 GitHub 官方 release 下载最新 macOS 包；如果本机已有官方 zip，放到 `work/upstream/GitHub.Desktop-arm64.zip` 和 `GitHub.Desktop-x64.zip`，脚本会直接复用，想强制重新下载可加 `--force`。需要代理时自行配置 `HTTPS_PROXY`，脚本不做额外处理。
 
 ## 审核和补充翻译
 
-包内的 `pending-ui-strings.json` 是待审核候选清单。macOS 版与 Windows 版共用一份词典 `locales/zh-CN.json`，但两个平台的菜单、右键菜单和部分对话框文案不同，因此 mac 上会有一批 Windows 版没有的候选，例如：
+包内的 `pending-ui-strings.json` 是待审核候选清单。macOS 版使用独立维护的词典 `locales/zh-CN.json`，不与 Windows 版共用；两个平台的菜单、右键菜单和部分对话框文案不同，mac 上会有一批平台特有的候选，例如：
 
 - 菜单：`Settings…`、`About GitHub Desktop`、`Install Command Line Tool…`
 - 右键菜单：`Reveal in Finder`、`Open in Shell`、`Copy Repo Name`

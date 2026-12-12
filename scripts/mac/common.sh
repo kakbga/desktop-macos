@@ -37,17 +37,17 @@ app_version() {
   sed -n 's/.*"version"[[:space:]]*:[[:space:]]*"\([0-9][0-9.]*\)".*/\1/p' "${RES}/package.json" | head -n 1
 }
 
-host_arch() {
-  case "$(uname -m)" in
+app_arch() {
+  local binary="${APP}/Contents/MacOS/GitHub Desktop"
+  [ -f "${binary}" ] || die "找不到主程序：${binary}"
+  command -v lipo >/dev/null 2>&1 || die '系统中找不到 lipo，无法判断 App 架构'
+  local archs
+  archs="$(lipo -archs "${binary}" 2>/dev/null || true)"
+  case "${archs}" in
     arm64) printf 'arm64' ;;
-    x86_64|amd64)
-      if command -v sysctl >/dev/null 2>&1 && [ "$(sysctl -n hw.optional.arm64 2>/dev/null)" = '1' ]; then
-        printf 'arm64'
-      else
-        printf 'x64'
-      fi
-      ;;
-    *) printf 'unknown' ;;
+    x86_64) printf 'x64' ;;
+    '') die '无法读取 App 架构' ;;
+    *) die "无法匹配的 App 架构：${archs}" ;;
   esac
 }
 
@@ -72,8 +72,8 @@ assert_app_version() {
 
 assert_app_arch() {
   local current
-  current="$(host_arch)"
-  [ "${current}" = "${PACKAGE_ARCH}" ] || die "架构不匹配：本包适用于 ${PACKAGE_ARCH}，当前系统是 ${current}"
+  current="$(app_arch)"
+  [ "${current}" = "${PACKAGE_ARCH}" ] || die "架构不匹配：本包适用于 ${PACKAGE_ARCH}，当前 App 是 ${current}"
 }
 
 ensure_writable() {
@@ -82,10 +82,21 @@ ensure_writable() {
 
 lock_patch() {
   LOCK="${RES}/.zh-cn.lock"
-  mkdir "${LOCK}" 2>/dev/null || die '另一个安装或恢复操作正在进行，请稍后重试'
+  if ! mkdir "${LOCK}" 2>/dev/null; then
+    local owner=''
+    [ -f "${LOCK}/pid" ] && owner="$(cat "${LOCK}/pid" 2>/dev/null || true)"
+    if [ -n "${owner}" ] && kill -0 "${owner}" 2>/dev/null; then
+      die '另一个安装或恢复操作正在进行，请稍后重试'
+    fi
+    info '清理上次操作残留的锁目录…'
+    rm -rf "${LOCK}"
+    mkdir "${LOCK}" 2>/dev/null || die '无法创建锁目录，请检查写入权限'
+  fi
+  printf '%s\n' "$$" > "${LOCK}/pid" 2>/dev/null || true
 }
 unlock_patch() {
   if [ -n "${LOCK:-}" ]; then
+    rm -f "${LOCK}/pid" 2>/dev/null || true
     rmdir "${LOCK}" 2>/dev/null || true
     LOCK=""
   fi
