@@ -7,6 +7,6 @@
   "engines": { "node": ">=22" },
   "scripts": {
     "generate": "node scripts/generate.cjs",
-    "test": "node --test test"
+    "test": "node --test test/eligible.test.cjs test/generate.test.cjs test/update-stats.test.cjs"
   }
 }
