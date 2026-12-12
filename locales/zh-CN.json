@@ -14577,6 +14577,13 @@
       "sources": [
         "app/src/ui/repository-settings/repository-settings.tsx"
       ]
+    },
+    {
+      "text": " leaves it unassigned; other unselected repositories keep their current account.",
+      "translation": " 会让它处于未分配状态；其他未选中的仓库保留当前账户。",
+      "sources": [
+        "app/src/ui/repository-account/manage-account-repositories-dialog.tsx"
+      ]
     }
   ]
 }
