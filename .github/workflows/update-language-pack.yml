@@ -58,6 +58,9 @@ jobs:
           echo "skip=${skip}" >> "${GITHUB_OUTPUT}"
 
       - uses: actions/checkout@v7
+        with:
+          # 统计步骤需要 rebase 到远端最新提交，浅克隆会缺少共同祖先。
+          fetch-depth: 0
 
       - uses: actions/setup-node@v7
         with:
@@ -148,10 +151,29 @@ jobs:
 
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md locales/zh-CN.json
-          if ! git diff --cached --quiet; then
-            git commit -m "更新 GitHub Desktop ${VERSION} macOS 汉化"
-            git push origin "HEAD:${REF_NAME}"
-          else
-            echo 'README 统计没有变化，无需提交'
+          # 运行期间可能有别的提交（例如上一次运行刚更新了 README），先和远端比对。
+          git fetch --quiet origin "${REF_NAME}"
+          if git diff --quiet "origin/${REF_NAME}" -- README.md locales/zh-CN.json; then
+            echo 'README 统计已由其他运行更新，无需提交'
+            exit 0
           fi
+          git add README.md locales/zh-CN.json
+          if git diff --cached --quiet; then
+            echo 'README 统计没有变化，无需提交'
+            exit 0
+          fi
+          git commit -m "更新 GitHub Desktop ${VERSION} macOS 汉化"
+          for attempt in 1 2 3; do
+            git fetch --quiet origin "${REF_NAME}"
+            if ! git rebase "origin/${REF_NAME}"; then
+              git rebase --abort || true
+              echo '与远端分支冲突，已停止提交。' >&2
+              exit 1
+            fi
+            if git push origin "HEAD:${REF_NAME}"; then
+              exit 0
+            fi
+            sleep 3
+          done
+          echo '推送 README 统计失败。' >&2
+          exit 1
