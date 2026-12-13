@@ -19,7 +19,7 @@ Electron 的内置菜单角色（`Window`、`Help`、`Minimize`、`Zoom`、`Serv
 | 匹配的不同文案 | 2018 条 |
 | 实际文本替换 | 2591 处 |
 | 待审核候选 | 140 条 |
-| 自动翻译词条 | 0 条 |
+| 自动翻译词条 | 4 条 |
 | 目标版本 | 4.0.0 |
 | 支持架构 | arm64 / x64 |
 <!-- localization-stats:end -->

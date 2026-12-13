@@ -14578,7 +14578,8 @@
       "translation": "用于 GitHub API 请求和 HTTPS 身份验证的账户。",
       "sources": [
         "app/src/ui/repository-settings/repository-settings.tsx"
-      ]
+      ],
+      "auto": true
     },
     {
       "text": " leaves it unassigned; other unselected repositories keep their current account.",
@@ -14592,7 +14593,8 @@
       "translation": "名称： ",
       "sources": [
         "app/src/ui/worktrees/worktree-list-item.tsx"
-      ]
+      ],
+      "auto": true
     },
     {
       "text": "Branch: ",
@@ -14613,14 +14615,16 @@
       "translation": " 这也会选择 GitHub Desktop 使用的提交身份。",
       "sources": [
         "app/src/ui/repository-settings/repository-settings.tsx"
-      ]
+      ],
+      "auto": true
     },
     {
       "text": " This does not change your Git author name or email.",
       "translation": " 这不会更改你的 Git 作者名称或邮箱。",
       "sources": [
         "app/src/ui/repository-settings/repository-settings.tsx"
-      ]
+      ],
+      "auto": true
     },
     {
       "text": " (missing)",
