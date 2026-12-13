@@ -8,5 +8,5 @@
 *.yml text eol=lf
 
 # 入库存放的汉化包 JS 必须保持原始字节，否则安装时哈希校验会失败。
-app-*/resources/app/*.js -text
+dist/app-*/resources/app/*.js -text
 
