@@ -5,7 +5,7 @@ const assert = require('node:assert/strict')
 const fs = require('node:fs')
 const os = require('node:os')
 const path = require('node:path')
-const { versionsFrom, hasPackages, packageName, run } = require('../scripts/update-stats.cjs')
+const { versionsFrom, hasPackages, packageName, run } = require('../update-stats.cjs')
 
 function release(version, { arm64 = true, x64 = true, draft = false } = {}) {
   const assets = []

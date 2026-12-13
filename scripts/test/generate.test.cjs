@@ -3,7 +3,7 @@
 const test = require('node:test')
 const assert = require('node:assert/strict')
 const path = require('node:path')
-const { localizeMenuRoles, loadDictionary, packageReadme } = require('../scripts/generate.cjs')
+const { localizeMenuRoles, loadDictionary, packageReadme } = require('../generate.cjs')
 
 test('菜单 role 会补上中文 label', () => {
   const source = 'const menu=[{role:"services",submenu:[]},{role:"hide"}];'
@@ -31,7 +31,7 @@ test('菜单结构次数不符时保持原样', () => {
 })
 
 test('词典可以正常加载', () => {
-  const entries = loadDictionary(path.resolve(__dirname, '..', 'locales', 'zh-CN.json'))
+  const entries = loadDictionary(path.resolve(__dirname, '..', '..', 'locales', 'zh-CN.json'))
   assert.ok(entries.size > 1000)
 })
 

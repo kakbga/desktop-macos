@@ -26,6 +26,12 @@ node scripts/translate-ui-candidates.cjs --pending "dist/app-${version}-arm64/pe
 node scripts/generate.cjs --app "${arm64}" --arch arm64
 node scripts/generate.cjs --app "${x64}" --arch x64
 
+# 自动翻译报告只生成在 arm64 目录，给 x64 包也复制一份。
+arm64Report="dist/app-${version}-arm64/auto-translation-report.json"
+if [ -f "${arm64Report}" ]; then
+  cp "${arm64Report}" "dist/app-${version}-x64/auto-translation-report.json"
+fi
+
 for arch in arm64 x64; do
   directory="dist/app-${version}-${arch}"
   [ -d "${directory}" ] || { echo "生成失败：找不到 ${directory}" >&2; exit 1; }

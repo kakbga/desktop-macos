@@ -2,7 +2,7 @@
 
 const test = require('node:test')
 const assert = require('node:assert/strict')
-const { eligible, validateTranslation, endpointFor } = require('../scripts/translate-ui-candidates.cjs')
+const { eligible, validateTranslation, endpointFor } = require('../translate-ui-candidates.cjs')
 
 function candidate(overrides = {}) {
   return { text: 'Clone this repository to your computer.', source: 'app/src/ui/clone-repository/clone-repository.tsx', displayFragment: true, displayField: null, ...overrides }

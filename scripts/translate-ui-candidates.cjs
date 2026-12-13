@@ -111,17 +111,41 @@ async function translateBatch(texts, apiKey, endpoint) {
 async function main() {
   const options = parseArgs(process.argv.slice(2))
   if (!options.pending) throw new Error('需要 --pending 指定待审核候选 JSON。')
-  const apiKey = process.env.DEEPL_AUTH_KEY
-  if (!apiKey) {
-    const message = '未配置 DEEPL_AUTH_KEY，跳过自动翻译。'
-    console.log(message)
-    if (process.env.GITHUB_ACTIONS === 'true') console.log(`::warning::${message}在仓库 Settings → Secrets → Actions 中配置后才会自动翻译。`)
-    return
-  }
-
   const pending = JSON.parse(fs.readFileSync(options.pending, 'utf8'))
   const dictionary = JSON.parse(fs.readFileSync(dictionaryPath, 'utf8'))
   const byText = new Map(dictionary.entries.map(entry => [entry.text, entry]))
+  const reportPath = path.join(path.dirname(options.pending), 'auto-translation-report.json')
+  const warnings = []
+
+  // 和 Windows 版一样，报告始终生成：本次翻译了什么、跳过了什么、词典里已有
+  // 哪些 auto 词条，下载汉化包的人不看运行日志也能核对。
+  const writeReport = (translated, rejected, added, sourcesAdded) => {
+    const filtered = pending.filter(candidate => !eligible(candidate))
+    const autoEntries = dictionary.entries
+      .filter(entry => entry.auto === true)
+      .map(entry => ({ text: entry.text, translation: entry.translation, sources: [...entry.sources] }))
+    const report = {
+      provider: 'deepl',
+      targetLang: 'ZH',
+      summary: {
+        candidates: pending.length,
+        uiCopy: groups.size,
+        translated: translated.length,
+        added,
+        sourcesAdded,
+        skipped: filtered.length + rejected.length,
+        autoEntries: autoEntries.length,
+        warnings: warnings.length,
+      },
+      translated,
+      skipped: [
+        ...filtered.map(candidate => ({ text: candidate.text, sources: [candidate.source], reason: 'not-ui-candidate' })),
+        ...rejected,
+      ],
+      autoEntries,
+    }
+    fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n', 'utf8')
+  }
 
   // 同一原文可能出现在多个 source，先按原文合并，只请求一次。
   const groups = new Map()
@@ -135,14 +159,23 @@ async function main() {
   }
 
   const candidates = [...groups.values()]
+  const apiKey = process.env.DEEPL_AUTH_KEY
+  if (!apiKey) {
+    const message = '未配置 DEEPL_AUTH_KEY，跳过自动翻译。'
+    warnings.push(message)
+    console.log(message)
+    if (process.env.GITHUB_ACTIONS === 'true') console.log(`::warning::${message}在仓库 Settings → Secrets → Actions 中配置后才会自动翻译。`)
+    writeReport([], [], 0, 0)
+    return
+  }
   if (!candidates.length) {
     console.log('没有符合条件且尚未收录的界面文案候选。')
+    writeReport([], [], 0, 0)
     return
   }
 
   const endpoint = endpointFor(apiKey)
   const translations = new Map()
-  const warnings = []
   for (let i = 0; i < candidates.length; i += BATCH_SIZE) {
     const batch = candidates.slice(i, i + BATCH_SIZE)
     try {
@@ -167,7 +200,7 @@ async function main() {
   const rejected = []
   for (const item of candidates) {
     const reason = validateTranslation(item.text, translations.get(item.text))
-    if (reason) rejected.push({ text: item.text, reason })
+    if (reason) rejected.push({ text: item.text, sources: item.sources, reason })
     else accepted.push({ text: item.text, translation: translations.get(item.text), sources: item.sources })
   }
 
@@ -193,6 +226,7 @@ async function main() {
   }
 
   if (accepted.length) fs.writeFileSync(dictionaryPath, JSON.stringify(dictionary, null, 2) + '\n', 'utf8')
+  writeReport(accepted, rejected, added, sourcesAdded)
   console.log(`DeepL 翻译 ${accepted.length} 条界面文案：新增词条 ${added} 条，补充来源 ${sourcesAdded} 处。`)
   if (rejected.length) {
     console.log(`拒绝 ${rejected.length} 条未通过校验的译文：`)
