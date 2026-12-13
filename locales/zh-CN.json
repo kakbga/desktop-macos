@@ -7265,7 +7265,8 @@
       "text": "Path: ",
       "translation": "路径：",
       "sources": [
-        "app/src/ui/repositories-list/repositories-list.tsx"
+        "app/src/ui/repositories-list/repositories-list.tsx",
+        "app/src/ui/worktrees/worktree-list-item.tsx"
       ]
     },
     {
@@ -14583,6 +14584,48 @@
       "translation": " 会让它处于未分配状态；其他未选中的仓库保留当前账户。",
       "sources": [
         "app/src/ui/repository-account/manage-account-repositories-dialog.tsx"
+      ]
+    },
+    {
+      "text": "Name: ",
+      "translation": "名称： ",
+      "sources": [
+        "app/src/ui/worktrees/worktree-list-item.tsx"
+      ]
+    },
+    {
+      "text": "Branch: ",
+      "translation": "分支： ",
+      "sources": [
+        "app/src/ui/worktrees/worktree-list-item.tsx"
+      ]
+    },
+    {
+      "text": "Commit: ",
+      "translation": "提交： ",
+      "sources": [
+        "app/src/ui/worktrees/worktree-list-item.tsx"
+      ]
+    },
+    {
+      "text": " This also selects the commit identity used by GitHub Desktop.",
+      "translation": " 这也会选择 GitHub Desktop 使用的提交身份。",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ]
+    },
+    {
+      "text": " This does not change your Git author name or email.",
+      "translation": " 这不会更改你的 Git 作者名称或邮箱。",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ]
+    },
+    {
+      "text": " (missing)",
+      "translation": "（已丢失）",
+      "sources": [
+        "app/src/ui/worktrees/worktree-list-item.tsx"
       ]
     }
   ]
