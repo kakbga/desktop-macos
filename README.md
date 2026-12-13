@@ -104,44 +104,35 @@ node scripts/translate-ui-candidates.cjs --pending dist/app-版本号-架构/pen
 
 ## 本地构建
 
-需要 Node.js 22 或更高版本，建议在 macOS 上执行（打包用到 `ditto`）。
+需要 Node.js 22 或更高版本，建议在 macOS 上执行（打包用到 `ditto`，下载解包用系统自带的 `unzip`）。
 
-用官方最新版一键生成两个架构：
+| 命令 | 作用 | 额外要求 |
+| --- | --- | --- |
+| `./generate.sh` | 用本机已安装的 GitHub Desktop 生成，默认读取 `/Applications/GitHub Desktop.app`，只生成一个架构。 | 该版本已装汉化时，先运行对应包的 `restore.command` 恢复原版。 |
+| `./generate-latest.sh` | 从 GitHub 官方下载最新 macOS 安装包，生成 arm64 和 x64 两个架构。 | 无，macOS 自带 `unzip`/`ditto`。 |
 
-```bash
-./generate-latest.sh
-```
-
-`generate.sh` 和 `generate-latest.sh` 都会调用自动翻译；没有设置 `DEEPL_AUTH_KEY` 时会跳过翻译、照常生成和打包。
-
-想临时启用一次自动翻译，把 Key 加到命令前面即可，只对这一次运行生效，不需要写进任何配置：
+两个脚本都会调用自动翻译；没有设置 `DEEPL_AUTH_KEY` 时会跳过翻译、照常生成和打包。想临时启用一次，把 Key 加到命令前面即可，不需要写进配置：
 
 ```bash
 DEEPL_AUTH_KEY='你的Key' ./generate.sh
 DEEPL_AUTH_KEY='你的Key' ./generate-latest.sh
 ```
 
-使用本机已安装的 GitHub Desktop 时，`generate.sh` 默认读取 `/Applications/GitHub Desktop.app`，不传参数即可：
-
-```bash
-./generate.sh
-```
-
-装在别的位置，或者想显式指定架构：
+`generate.sh` 还可以指定安装位置或架构（`generate-latest.sh` 不需要参数）：
 
 ```bash
 ./generate.sh --app "/path/to/GitHub Desktop.app" --arch arm64
 ```
 
+`--app` 可以指向 `GitHub Desktop.app`、`Contents/Resources/app` 或解压出来的 `app-x.y.z` 目录；不传 `--arch` 时会读取原生模块的 Mach-O 头自动判断。
+
 首次运行如果提示 `Permission denied`，先执行 `chmod +x generate.sh scripts/mac/*.sh scripts/mac/*.command`，或者改用 `bash generate.sh`。
 
-也可以直接调用生成器（输出到 `dist/`）：
+也可以直接调用生成器（只生成目录，不打包 ZIP）：
 
 ```bash
 node scripts/generate.cjs --app "/Applications/GitHub Desktop.app" --arch arm64
 ```
-
-`--app` 可以指向 `GitHub Desktop.app`、`Contents/Resources/app` 或解压出来的 `app-x.y.z` 目录。不传 `--arch` 时会读取原生模块的 Mach-O 头自动判断架构。
 
 成功后产物位于：
 
@@ -151,13 +142,11 @@ dist/
 └── GitHubDesktop-版本号-zh-CN-macos-架构.zip
 ```
 
-`app-版本号-架构/` 解包目录会随工作流同步提交到仓库，ZIP 不入库。
-
-生成器会输出本次匹配的文案数、替换处数和待审核候选数，详细结果见包内的 `translation-report.json`。
+`app-版本号-架构/` 解包目录会随工作流同步提交到仓库，ZIP 不入库；同版本重复构建会覆盖同名产物，旧版本目录会保留。生成器会输出匹配的文案数、替换处数和待审核候选数，详细结果见包内的 `translation-report.json` 和 `auto-translation-report.json`。
 
 修改脚本后可以运行 `npm test` 验证候选筛选、菜单补标签、统计更新等逻辑；工作流也会在生成前跑一遍测试和 `bash -n` 语法检查。
 
-下载脚本默认从 GitHub 官方 release 下载最新 macOS 包；如果本机已有官方 zip，放到 `work/upstream/GitHub.Desktop-arm64.zip` 和 `GitHub.Desktop-x64.zip`，脚本会直接复用，想强制重新下载可加 `--force`。需要代理时自行配置 `HTTPS_PROXY`，脚本不做额外处理。
+下载脚本默认从 GitHub 官方 release 下载最新 macOS 包；如果本机已有官方 zip，放到 `work/upstream/GitHub.Desktop-arm64.zip` 和 `GitHub.Desktop-x64.zip`，脚本会直接复用，想强制重新下载可执行 `node scripts/download-latest.cjs --force`。需要代理时自行配置 `HTTPS_PROXY`，脚本不做额外处理。
 
 ## 审核和补充翻译
 
