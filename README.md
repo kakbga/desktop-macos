@@ -112,6 +112,8 @@ node scripts/translate-ui-candidates.cjs --pending dist/app-版本号-架构/pen
 ./generate-latest.sh
 ```
 
+`generate.sh` 只生成汉化包，不调用翻译；`generate-latest.sh` 会调用自动翻译，但没有设置 `DEEPL_AUTH_KEY` 时会跳过翻译、照常生成和打包。
+
 使用本机已安装的 GitHub Desktop 时，`generate.sh` 默认读取 `/Applications/GitHub Desktop.app`，不传参数即可：
 
 ```bash
