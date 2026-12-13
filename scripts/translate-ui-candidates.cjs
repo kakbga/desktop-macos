@@ -32,6 +32,7 @@ function escapeRegExp(text) {
 
 function eligible(candidate) {
   if (!candidate || !candidate.source?.startsWith('app/src/ui/')) return false
+  if (/\/(?:test-[^/]*|__tests__)\//i.test(candidate.source)) return false
   if (!candidate.displayFragment && !candidate.displayField) return false
   const { text } = candidate
   if (typeof text !== 'string' || !text || text.trim() !== text || text.length > 1200) return false
@@ -48,6 +49,8 @@ function validateTranslation(source, translation) {
   if (typeof translation !== 'string' || !translation.trim()) return 'empty'
   if (translation.trim() === source.trim()) return 'unchanged'
   if (!CJK.test(translation)) return 'no-chinese'
+  const placeholders = value => (value.match(/\{\{[^{}]+\}\}|\$\{[^{}]+\}|\{[A-Za-z_$][\w$.-]*\}|\$[A-Za-z_]\w*|%(?:\([^)]+\))?[#0 +\-]*\d*(?:\.\d+)?[diouxXeEfFgGcrsa]/g) || []).sort()
+  if (JSON.stringify(placeholders(source)) !== JSON.stringify(placeholders(translation))) return 'placeholder-changed'
   for (const term of protectedTerms) {
     const pattern = new RegExp(`(?:^|[^A-Za-z0-9])${escapeRegExp(term)}(?:$|[^A-Za-z0-9])`)
     if (pattern.test(source) && !translation.toLowerCase().includes(term.toLowerCase())) return `term-changed:${term}`
