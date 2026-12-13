@@ -96,11 +96,14 @@ GitHub Actions 每天北京时间 8:00 检查 GitHub Desktop 官方最新稳定�
 
 翻译脚本还会在包内生成 `auto-translation-report.json`：`summary` 记录候选、翻译、跳过和词典中 `auto` 词条的数量，`translated` 是本次译文，`skipped` 是被过滤的候选及原因，`autoEntries` 是词典里所有自动翻译词条的累计清单。即使这次没有候选需要翻译也会生成。
 
-本地可以对某个包的候选单独运行：
+本地也可以只对某个包运行一次翻译。脚本会直接修改 `locales/zh-CN.json`，但不会重新生成包，所以跑完要再执行一次构建：
 
 ```bash
-node scripts/translate-ui-candidates.cjs --pending dist/app-版本号-架构/pending-ui-strings.json
+DEEPL_AUTH_KEY='你的Key' node scripts/translate-ui-candidates.cjs --pending dist/app-版本号-架构/pending-ui-strings.json
+./generate.sh
 ```
+
+不带 `DEEPL_AUTH_KEY` 时这条命令只会跳过翻译并写一份报告，不会改词典。
 
 ## 本地构建
 
