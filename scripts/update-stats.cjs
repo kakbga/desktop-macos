@@ -57,7 +57,7 @@ function downloadUrl(repository, version, arch) {
   return `https://github.com/${repository}/releases/download/desktop-${version}-zh-CN/${packageName(version, arch)}`
 }
 
-function statsBlock(report, version) {
+function statsBlock(report, version, autoCount = 0) {
   const uniqueCount = new Set(report.applied.map(x => x.text)).size
   const replacementCount = Object.values(report.files).reduce((sum, file) => sum + file.occurrences, 0)
   const pendingCount = report.pendingCandidates.length
@@ -68,10 +68,16 @@ function statsBlock(report, version) {
     `| 匹配的不同文案 | ${uniqueCount} 条 |`,
     `| 实际文本替换 | ${replacementCount} 处 |`,
     `| 待审核候选 | ${pendingCount} 条 |`,
+    `| 自动翻译词条 | ${autoCount} 条 |`,
     `| 目标版本 | ${version} |`,
     '| 支持架构 | arm64 / x64 |',
     '<!-- localization-stats:end -->',
   ].join('\n')
+}
+
+function countAutoEntries(dictionaryPath) {
+  const dictionary = JSON.parse(fs.readFileSync(dictionaryPath, 'utf8'))
+  return dictionary.entries.filter(entry => entry.auto === true).length
 }
 
 function historyBlock(repository, version, older) {
@@ -94,8 +100,9 @@ function replaceBlock(readme, name, block) {
   return readme.replace(pattern, block)
 }
 
-function run({ reportPath, version, repository, readmePath = 'README.md', releases }) {
+function run({ reportPath, version, repository, readmePath = 'README.md', releases, dictionaryPath = path.join(__dirname, '..', 'locales', 'zh-CN.json') }) {
   const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'))
+  const autoCount = countAutoEntries(dictionaryPath)
   const releaseList = releases || listReleases(repository)
   const versions = versionsFrom(releaseList)
   if (!versions.includes(version)) versions.push(version)
@@ -106,13 +113,13 @@ function run({ reportPath, version, repository, readmePath = 'README.md', releas
   const badgePattern = /^\[!\[GitHub Desktop [^\]]+\]\([^)]*\)\]\([^)]*\)\r?$/m
   if ((readme.match(badgePattern) || []).length !== 1) throw new Error('README.md 中的版本徽章缺失或重复')
   readme = readme.replace(badgePattern, badge)
-  readme = replaceBlock(readme, 'localization-stats', statsBlock(report, version))
+  readme = replaceBlock(readme, 'localization-stats', statsBlock(report, version, autoCount))
   readme = replaceBlock(readme, 'localization-history', historyBlock(repository, version, older))
   fs.writeFileSync(readmePath, readme)
 
   const uniqueCount = new Set(report.applied.map(x => x.text)).size
   const replacementCount = Object.values(report.files).reduce((sum, file) => sum + file.occurrences, 0)
-  return { uniqueCount, replacementCount, pendingCount: report.pendingCandidates.length, versions: older }
+  return { uniqueCount, replacementCount, pendingCount: report.pendingCandidates.length, autoCount, versions: older }
 }
 
 function main() {
@@ -126,7 +133,7 @@ function main() {
     readmePath: path.resolve(options.readme || 'README.md'),
     releases,
   })
-  console.log(`README 已更新：${result.uniqueCount} 条文案 / ${result.replacementCount} 处替换 / ${result.pendingCount} 条候选`)
+  console.log(`README 已更新：${result.uniqueCount} 条文案 / ${result.replacementCount} 处替换 / ${result.pendingCount} 条候选 / ${result.autoCount} 条自动翻译词条`)
 }
 
 if (require.main === module) {
@@ -138,4 +145,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { versionsFrom, compareVersions, downloadUrl, hasPackages, packageName, run, statsBlock, historyBlock }
+module.exports = { versionsFrom, compareVersions, downloadUrl, hasPackages, packageName, run, statsBlock, historyBlock, countAutoEntries }

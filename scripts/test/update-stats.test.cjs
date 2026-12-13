@@ -56,23 +56,37 @@ test('更新统计和历史时跳过缺包的版本', () => {
       pendingCandidates: [{}, {}, {}],
     }),
   )
+  const dictionaryPath = path.join(directory, 'zh-CN.json')
+  fs.writeFileSync(
+    dictionaryPath,
+    JSON.stringify({
+      entries: [
+        { text: 'A', translation: '甲', sources: [], auto: true },
+        { text: 'B', translation: '乙', sources: [] },
+        { text: 'C', translation: '丙', sources: [], auto: true },
+      ],
+    }),
+  )
 
   const result = run({
     reportPath,
     version: '4.0.0',
     repository: 'o/r',
     readmePath,
+    dictionaryPath,
     releases: [release('4.0.0'), release('3.9.0', { x64: false }), release('3.8.0'), release('3.7.0')],
   })
   assert.equal(result.uniqueCount, 2)
   assert.equal(result.replacementCount, 12)
   assert.equal(result.pendingCount, 3)
+  assert.equal(result.autoCount, 2)
 
   const readme = fs.readFileSync(readmePath, 'utf8')
   assert.match(readme, /GitHub_Desktop-4\.0\.0-blue/)
   assert.match(readme, /\| 匹配的不同文案 \| 2 条 \|/)
   assert.match(readme, /\| 实际文本替换 \| 12 处 \|/)
   assert.match(readme, /\| 待审核候选 \| 3 条 \|/)
+  assert.match(readme, /\| 自动翻译词条 \| 2 条 \|/)
   assert.match(readme, /4\.0\.0（最新）/)
   assert.match(readme, /3\.8\.0/)
   assert.match(readme, /3\.7\.0/)
