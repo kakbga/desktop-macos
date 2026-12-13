@@ -23,6 +23,7 @@ test('技术文本和边缘候选会被过滤', () => {
     candidate({ text: 'https://example.com' }), // URL
     candidate({ text: 'console.warn("x")' }), // 代码
     candidate({ text: 'Clone this repository.', source: 'app/src/lib/foo.ts' }), // 源码范围外
+    candidate({ text: 'Clone this repository.', source: 'app/src/ui/lib/test-ui-components/test-ui-components.ts' }), // 测试专用 UI
     candidate({ text: 'Clone this repository.', displayFragment: false, displayField: null }), // 不渲染
   ]
   for (const item of rejected) assert.equal(eligible(item), false, item.text)
@@ -33,6 +34,8 @@ test('译文校验会拒绝空、未翻译、无中文和产品名被改动的�
   assert.equal(validateTranslation('Open', ''), 'empty')
   assert.equal(validateTranslation('Open', 'Open'), 'unchanged')
   assert.equal(validateTranslation('Open', 'Apri'), 'no-chinese')
+  assert.equal(validateTranslation('Open {name}', '打开 {name}'), null)
+  assert.equal(validateTranslation('Open {name}', '打开 {user}'), 'placeholder-changed')
   assert.match(validateTranslation('Open GitHub Desktop.', '打开 GitHub 桌面版。'), /^term-changed:/)
   assert.equal(validateTranslation('Open GitHub Desktop.', '打开 GitHub Desktop。'), null)
 })
