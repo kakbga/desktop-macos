@@ -82,7 +82,7 @@ GitHub Desktop 的自动更新会整体替换 `.app`，汉化随之失效。更�
 
 GitHub Actions 每天北京时间 8:00 检查 GitHub Desktop 官方最新稳定版，发现新版本时下载官方 macOS 安装包，生成 arm64 和 x64 两个汉化包并发布到 Releases；当前版本已有对应 Release 时跳过。手动运行工作流时可勾选 `force`，强制重建并更新同一版本的 Release。
 
-工作流在 macOS runner 上执行 `generate-latest.sh`：`scripts/download-latest.cjs` 下载官方两个架构的 zip，只解出 `Contents/Resources/app`，生成后打包成 `GitHubDesktop-版本号-zh-CN-macos-架构.zip`，最后用 `scripts/update-stats.cjs` 同步本文件的统计和历史版本。
+工作流在 macOS runner 上执行 `generate-latest.sh`：`scripts/download-latest.cjs` 下载官方两个架构的 zip，只解出 `Contents/Resources/app`，生成后打包成 `GitHubDesktop-版本号-zh-CN-macos-架构.zip`，最后用 `scripts/update-stats.cjs` 同步本文件的统计和历史版本。`dist/` 里的解包目录会随统计一起提交进仓库，ZIP 文件不入库。
 
 [查看 Actions 运行记录](https://github.com/kakbga/desktop-macos/actions/workflows/update-language-pack.yml) · [查看 Releases](https://github.com/kakbga/desktop-macos/releases)
 
@@ -139,6 +139,8 @@ dist/
 ├── app-版本号-架构/          # 解压后的汉化包
 └── GitHubDesktop-版本号-zh-CN-macos-架构.zip
 ```
+
+`app-版本号-架构/` 解包目录会随工作流同步提交到仓库，ZIP 不入库。
 
 生成器会输出本次匹配的文案数、替换处数和待审核候选数，详细结果见包内的 `translation-report.json`。
 

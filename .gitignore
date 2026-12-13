@@ -1,4 +1,4 @@
-dist/
+dist/*.zip
 work/
 node_modules/
 *.tmp
