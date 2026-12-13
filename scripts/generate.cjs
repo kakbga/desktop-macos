@@ -255,6 +255,13 @@ function generate({ app, output, arch, dictionaryPath = path.join(projectRoot, '
   for (const file of ['install.sh', 'restore.sh', 'common.sh', 'install.command', 'restore.command']) artifacts.set(file, fs.readFileSync(path.join(projectRoot, 'scripts', 'mac', file)))
   artifacts.set('LICENSE', fs.readFileSync(path.join(projectRoot, 'LICENSE')))
   // Generate and validate everything before creating any output file.
+  // 同一版本重新生成时先清空目录，避免上次遗留的文件；自动翻译报告由翻译步骤重写，保留。
+  if (fs.existsSync(destination)) {
+    for (const name of fs.readdirSync(destination)) {
+      if (name === 'auto-translation-report.json') continue
+      fs.rmSync(path.join(destination, name), { recursive: true, force: true })
+    }
+  }
   for (const [relative, content] of artifacts) {
     const target = path.join(destination, relative)
     fs.mkdirSync(path.dirname(target), { recursive: true })
