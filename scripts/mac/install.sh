@@ -90,3 +90,4 @@ done
 resign_app
 info "GitHub Desktop ${PACKAGE_VERSION} 汉化已安装。"
 info "原版备份：${BACKUP}"
+info '提示：已安装汉化时应用内自动更新会因签名校验失败而不可用；升级请先安装官方新版，再安装对应版本的汉化包。'

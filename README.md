@@ -76,9 +76,11 @@ APP_PATH="$HOME/Applications/GitHub Desktop.app" ./install.sh
 
 ## 签名与自动更新
 
-macOS 的 `.app` 经过签名和公证。替换其中的 JavaScript 文件会让签名失效，安装脚本会在最后尝试 ad-hoc 重新签名（`codesign --force --deep --sign -`）；如果失败，程序通常仍可启动，必要时在终端手动执行该命令。
+macOS 的 `.app` 经过签名和公证。替换其中的 JavaScript 文件会让 GitHub 的原签名失效，安装脚本会在最后用 ad-hoc 重新签名（`codesign --force --deep --sign -`）；如果失败，程序通常仍可启动，必要时在终端手动执行该命令。
 
-GitHub Desktop 的自动更新会整体替换 `.app`，汉化随之失效。更新到新版本后，需要等待对应版本的汉化包再安装；旧包会因为版本或哈希不匹配而拒绝安装。
+因此**安装汉化后，GitHub Desktop 的应用内自动更新会失败**，通常提示 `Code signature … did not pass validation`（代码未能满足指定的代码要求）：更新器会用当前应用的代码签名要求去校验下载的官方包，而 ad-hoc 重签后的应用已经和 GitHub 官方签名不一致。`restore.command` 不会恢复 GitHub 的原签名，所以也不能让应用内更新恢复可用。
+
+升级时请直接下载官方新版 GitHub Desktop 安装包（替换现有应用），再安装对应版本的汉化包；旧包会因为版本或哈希不匹配而拒绝安装。
 
 ## 自动构建
 
