@@ -140,7 +140,7 @@ dist/
 └── GitHubDesktop-版本号-zh-CN-macos-架构.zip
 ```
 
-`app-版本号-架构/` 解包目录会随工作流同步提交到仓库，ZIP 不入库；同版本重复构建会覆盖同名产物，旧版本目录会保留。生成器会输出匹配的文案数、替换处数和待审核候选数，详细结果见包内的 `translation-report.json` 和 `auto-translation-report.json`。
+`app-版本号-架构/` 解包目录会随工作流同步提交到仓库，ZIP 不入库；同版本重复构建会覆盖同名产物，`dist` 最多保留最新两个版本，更旧的目录会被自动删除。生成器会输出匹配的文案数、替换处数和待审核候选数，详细结果见包内的 `translation-report.json` 和 `auto-translation-report.json`。
 
 修改脚本后可以运行 `npm test` 验证候选筛选、菜单补标签、统计更新等逻辑；工作流也会在生成前跑一遍测试和 `bash -n` 语法检查。
 

@@ -2,8 +2,10 @@
 
 const test = require('node:test')
 const assert = require('node:assert/strict')
+const fs = require('node:fs')
+const os = require('node:os')
 const path = require('node:path')
-const { localizeMenuRoles, loadDictionary, packageReadme } = require('../generate.cjs')
+const { localizeMenuRoles, loadDictionary, packageReadme, pruneOldVersions } = require('../generate.cjs')
 
 test('菜单 role 会补上中文 label', () => {
   const source = 'const menu=[{role:"services",submenu:[]},{role:"hide"}];'
@@ -38,4 +40,20 @@ test('词典可以正常加载', () => {
 test('包内 README 使用 LF 换行', () => {
   const text = packageReadme({ manifest: { version: '4.0.0', arch: 'arm64' }, unique: 1, occurrences: 2 })
   assert.equal(text.includes('\r'), false)
+})
+
+test('dist 只保留最新两个版本', () => {
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'mac-prune-'))
+  for (const name of ['app-4.0.0-arm64', 'app-4.0.0-x64', 'app-4.0.1-arm64', 'app-4.0.2-arm64']) {
+    fs.mkdirSync(path.join(directory, name))
+  }
+  for (const name of ['GitHubDesktop-4.0.0-zh-CN-macos-arm64.zip', 'GitHubDesktop-4.0.1-zh-CN-macos-arm64.zip', 'GitHubDesktop-4.0.2-zh-CN-macos-arm64.zip']) {
+    fs.writeFileSync(path.join(directory, name), '')
+  }
+  pruneOldVersions(directory, '4.0.2')
+  assert.deepEqual(
+    fs.readdirSync(directory).sort(),
+    ['GitHubDesktop-4.0.1-zh-CN-macos-arm64.zip', 'GitHubDesktop-4.0.2-zh-CN-macos-arm64.zip', 'app-4.0.1-arm64', 'app-4.0.2-arm64'].sort(),
+  )
+  fs.rmSync(directory, { recursive: true, force: true })
 })
