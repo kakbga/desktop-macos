@@ -1,0 +1,1048 @@
+{
+  "provider": "deepl",
+  "targetLang": "ZH",
+  "summary": {
+    "candidates": 143,
+    "uiCopy": 0,
+    "translated": 0,
+    "added": 0,
+    "sourcesAdded": 0,
+    "skipped": 143,
+    "autoEntries": 4,
+    "warnings": 0
+  },
+  "translated": [],
+  "skipped": [
+    {
+      "text": "Unable show item in folder '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to retrieve file information for ",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Preventing direct open of path '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "' because it was identified as an application bundle",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to confirm revealing folder '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to reveal folder '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Trying to get the folder contents of a non-folder at '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Desktop",
+      "sources": [
+        "app/src/main-process/menu/build-default-menu.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to get spell check menu items  - no electron context-menu event",
+      "sources": [
+        "app/src/main-process/menu/build-spell-check-menu.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Desktop",
+      "sources": [
+        "app/src/ui/lib/app-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Executing ",
+      "sources": [
+        "app/src/ui/lib/git-perf.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": " (took ",
+      "sources": [
+        "app/src/ui/lib/git-perf.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": " took ",
+      "sources": [
+        "app/src/ui/lib/timing.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Error parsing updates url",
+      "sources": [
+        "app/src/ui/lib/update-store.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Error updating priority update status",
+      "sources": [
+        "app/src/ui/lib/update-store.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable show item in folder '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to retrieve file information for ",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Preventing direct open of path '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "' because it was identified as an application bundle",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to confirm revealing folder '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to reveal folder '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Trying to get the folder contents of a non-folder at '",
+      "sources": [
+        "app/src/ui/main-process-proxy.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": " as it is outside the bounds",
+      "sources": [
+        "app/src/ui/lib/list/section-list.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "' as it is outside the bounds",
+      "sources": [
+        "app/src/ui/lib/list/section-list.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Invalid selected rows that contained a negative number passed to SectionList component. This will cause keyboard navigation and focus problems.",
+      "sources": [
+        "app/src/ui/lib/list/section-list.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Ctrl",
+      "sources": [
+        "app/src/ui/repositories-list/repositories-list.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Shift",
+      "sources": [
+        "app/src/ui/repositories-list/repositories-list.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": " as it is outside the bounds of the array [0, ",
+      "sources": [
+        "app/src/ui/lib/list/list.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "' as it is outside the bounds of the array [0, ",
+      "sources": [
+        "app/src/ui/lib/list/list.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Invalid selected rows that contained a negative number passed to List component. This will cause keyboard navigation and focus problems.",
+      "sources": [
+        "app/src/ui/lib/list/list.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to set cursor position when element is null",
+      "sources": [
+        "app/src/ui/autocompletion/autocompleting-text-input.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "The regex (",
+      "sources": [
+        "app/src/ui/autocompletion/autocompleting-text-input.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": ") returned from ",
+      "sources": [
+        "app/src/ui/autocompletion/autocompleting-text-input.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": " isn't global, but it should be!",
+      "sources": [
+        "app/src/ui/autocompletion/autocompleting-text-input.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Avatar tokens are only available for ghe.com",
+      "sources": [
+        "app/src/ui/lib/avatar.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "No account found for endpoint",
+      "sources": [
+        "app/src/ui/lib/avatar.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Avatar token missing",
+      "sources": [
+        "app/src/ui/lib/avatar.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Avatar URL already resolved or endpoint is missing",
+      "sources": [
+        "app/src/ui/lib/avatar.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Email does not appear to be a bot email",
+      "sources": [
+        "app/src/ui/lib/avatar.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "No avatar url returned from API",
+      "sources": [
+        "app/src/ui/lib/avatar.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": ":scope > div.dialog-header button.close",
+      "sources": [
+        "app/src/ui/dialog/dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": ".gitignore",
+      "sources": [
+        "app/src/ui/repository-settings/git-ignore.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Enterprise",
+      "sources": [
+        "app/src/ui/lib/git-email-not-found-warning.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "RepositorySettings: unable to read root .gitignore file for ",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "RepositorySettings: unable to set remote URL at ",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "RepositorySettings: unable to save gitignore at ",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "RepositorySettings: unable to update Git identity at ",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Enter",
+      "sources": [
+        "app/src/ui/app-menu/menu-pane.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Ctrl",
+      "sources": [
+        "app/src/ui/branches/no-branches.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Shift",
+      "sources": [
+        "app/src/ui/branches/no-branches.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "\n        </head>\n        <body class=\"markdown-body\">\n          <div id=\"content\">\n          ",
+      "sources": [
+        "app/src/ui/lib/sandboxed-markdown.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "No oldLineNumber for ",
+      "sources": [
+        "app/src/ui/diff/side-by-side-diff.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "No newLineNumber for ",
+      "sources": [
+        "app/src/ui/diff/side-by-side-diff.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": " value for ",
+      "sources": [
+        "app/src/ui/diff/side-by-side-diff.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "keyboard selection toggle despite no file - what?",
+      "sources": [
+        "app/src/ui/changes/sidebar.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "The DropdownSuggestedActions component was provided an empty array. It requires an array of at least one item.",
+      "sources": [
+        "app/src/ui/suggested-actions/dropdown-suggested-action.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Could not find matching menu item for ",
+      "sources": [
+        "app/src/ui/changes/no-changes.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Could not find matching menu item for 'create-pull-request'",
+      "sources": [
+        "app/src/ui/changes/no-changes.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Could not find matching menu item for 'preview-pull-request'",
+      "sources": [
+        "app/src/ui/changes/no-changes.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Atom",
+      "sources": [
+        "app/src/ui/tutorial/tutorial-panel.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Ctrl",
+      "sources": [
+        "app/src/ui/tutorial/tutorial-panel.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Shift",
+      "sources": [
+        "app/src/ui/tutorial/tutorial-panel.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "README.md",
+      "sources": [
+        "app/src/ui/tutorial/tutorial-panel.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Git",
+      "sources": [
+        "app/src/ui/tutorial/welcome.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub",
+      "sources": [
+        "app/src/ui/tutorial/welcome.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Desktop",
+      "sources": [
+        "app/src/ui/tutorial/welcome.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": " branch-name-warning branch-name-error",
+      "sources": [
+        "app/src/ui/lib/ref-name-text-box.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Desktop",
+      "sources": [
+        "app/src/ui/welcome/start.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Enterprise",
+      "sources": [
+        "app/src/ui/preferences/accounts.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Git Credential Manager",
+      "sources": [
+        "app/src/ui/preferences/advanced.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "main",
+      "sources": [
+        "app/src/ui/preferences/git.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "master",
+      "sources": [
+        "app/src/ui/preferences/git.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Copilot",
+      "sources": [
+        "app/src/ui/preferences/integrations.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Copilot",
+      "sources": [
+        "app/src/ui/lib/copilot-model-picker.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Enterprise",
+      "sources": [
+        "app/src/ui/preferences/copilot.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Copilot",
+      "sources": [
+        "app/src/ui/preferences/preferences.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Git",
+      "sources": [
+        "app/src/ui/preferences/preferences.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Azure",
+      "sources": [
+        "app/src/ui/preferences/copilot-custom-providers-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Anthropic",
+      "sources": [
+        "app/src/ui/preferences/copilot-custom-providers-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Azure",
+      "sources": [
+        "app/src/ui/copilot/edit-byok-provider-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Anthropic",
+      "sources": [
+        "app/src/ui/copilot/edit-byok-provider-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "gpt-4o",
+      "sources": [
+        "app/src/ui/copilot/edit-byok-model-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "llama3",
+      "sources": [
+        "app/src/ui/copilot/edit-byok-model-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace, 'Apple Color Emoji', 'Segoe UI', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+      "sources": [
+        "app/src/ui/get-monospace-font-family.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to resolve repository creation destination",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to determine repository type",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: creation failed at ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: the directory at ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: unable to initialize a Git repository at ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: unable to write README at ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": ". Only names returned from getGitIgnoreNames() can be used.",
+      "sources": [
+        "app/src/ui/add-repository/gitignores.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: unable to write .gitignore file at ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: unable to write .git/description file at ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: unable to write LICENSE at ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "# Auto detect text files and perform LF normalization\n* text=auto\n",
+      "sources": [
+        "app/src/ui/add-repository/git-attributes.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: unable to write .gitattributes at ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: unable to get status for ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: initial commit failed at ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "createRepository: unable to assign @",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": " to ",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "README.md",
+      "sources": [
+        "app/src/ui/add-repository/create-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "hubot/cool-repo",
+      "sources": [
+        "app/src/ui/clone-repository/clone-generic-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub",
+      "sources": [
+        "app/src/ui/clone-repository/clone-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "CloneRepository: Path validation failed. Error: ",
+      "sources": [
+        "app/src/ui/clone-repository/clone-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "CloneRepository: clone failed to complete to ",
+      "sources": [
+        "app/src/ui/clone-repository/clone-repository.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "create branch",
+      "sources": [
+        "app/src/ui/create-branch/create-branch-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Copilot",
+      "sources": [
+        "app/src/ui/copilot-app/copilot-app-not-found-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Desktop",
+      "sources": [
+        "app/src/ui/about/about.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Couldn't get the repository's description",
+      "sources": [
+        "app/src/ui/publish-repository/publish.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Couldn't parse licenses!",
+      "sources": [
+        "app/src/ui/acknowledgements/acknowledgements.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Desktop",
+      "sources": [
+        "app/src/ui/acknowledgements/acknowledgements.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub",
+      "sources": [
+        "app/src/ui/acknowledgements/acknowledgements.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "support@github.com",
+      "sources": [
+        "app/src/ui/terms-and-conditions/terms-and-conditions.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Git LFS",
+      "sources": [
+        "app/src/ui/lfs/initialize-lfs.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Git LFS",
+      "sources": [
+        "app/src/ui/changes/oversized-files-warning.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "stash and checkout",
+      "sources": [
+        "app/src/ui/stash-changes/stash-and-switch-branch-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Fork creation through API failed (",
+      "sources": [
+        "app/src/ui/forks/create-fork-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "create tag",
+      "sources": [
+        "app/src/ui/create-tag/create-tag-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "ConflictsDialog: onSubmit failed",
+      "sources": [
+        "app/src/ui/multi-commit-operation/dialog/conflicts-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "ConflictsDialog: onAbort failed",
+      "sources": [
+        "app/src/ui/multi-commit-operation/dialog/conflicts-dialog.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Copilot",
+      "sources": [
+        "app/src/ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "] - Invalid state - ",
+      "sources": [
+        "app/src/ui/multi-commit-operation/base-multi-commit-operation.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": " ended during ",
+      "sources": [
+        "app/src/ui/multi-commit-operation/base-multi-commit-operation.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "GitHub Copilot",
+      "sources": [
+        "app/src/ui/copilot/copilot-disclaimer.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "App ready time: ",
+      "sources": [
+        "app/src/ui/app.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Load time: ",
+      "sources": [
+        "app/src/ui/app.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Renderer ready time: ",
+      "sources": [
+        "app/src/ui/app.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Could not determine repository type",
+      "sources": [
+        "app/src/ui/app.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "#repository-sidebar button.commit-button",
+      "sources": [
+        "app/src/ui/app.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Attempted to open a popup of type '",
+      "sources": [
+        "app/src/ui/app.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "' without an Id",
+      "sources": [
+        "app/src/ui/app.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Tip is not in a valid state, which is required to start the cherry-pick flow",
+      "sources": [
+        "app/src/ui/app.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "ResizeObserver loop completed with undelivered notifications.",
+      "sources": [
+        "app/src/ui/lib/uncaught-exception.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "ResizeObserver loop limit exceeded",
+      "sources": [
+        "app/src/ui/lib/uncaught-exception.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "\n    at ",
+      "sources": [
+        "app/src/ui/lib/uncaught-exception.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Uncaught exception",
+      "sources": [
+        "app/src/ui/index.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Error",
+      "sources": [
+        "app/src/ui/lib/uncaught-exception.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Database",
+      "sources": [
+        "app/src/ui/index.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to parse Push Protection secret locations",
+      "sources": [
+        "app/src/ui/secret-scanning/extract-secret-scanning-results.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "Unable to parse an HTTPS Push Protection bypass URL",
+      "sources": [
+        "app/src/ui/secret-scanning/extract-secret-scanning-results.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "request an exemption",
+      "sources": [
+        "app/src/ui/secret-scanning/extract-secret-scanning-results.ts"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "URL action ",
+      "sources": [
+        "app/src/ui/index.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    },
+    {
+      "text": "CLI action ",
+      "sources": [
+        "app/src/ui/index.tsx"
+      ],
+      "reason": "not-ui-candidate"
+    }
+  ],
+  "autoEntries": [
+    {
+      "text": "The account used for GitHub API requests and HTTPS authentication.",
+      "translation": "用于 GitHub API 请求和 HTTPS 身份验证的账户。",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ]
+    },
+    {
+      "text": "Name: ",
+      "translation": "名称： ",
+      "sources": [
+        "app/src/ui/worktrees/worktree-list-item.tsx"
+      ]
+    },
+    {
+      "text": " This also selects the commit identity used by GitHub Desktop.",
+      "translation": " 这也会选择 GitHub Desktop 使用的提交身份。",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ]
+    },
+    {
+      "text": " This does not change your Git author name or email.",
+      "translation": " 这不会更改你的 Git 作者名称或邮箱。",
+      "sources": [
+        "app/src/ui/repository-settings/repository-settings.tsx"
+      ]
+    }
+  ]
+}
