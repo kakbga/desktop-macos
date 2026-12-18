@@ -5,7 +5,7 @@
   "arch": "arm64",
   "version": "4.0.1",
   "locale": "zh-CN",
-  "dictionarySha256": "bfb3ad9f6d2ce3a1419553ec108d9d738f9c6887916c945a40b50bddd3b85a93",
+  "dictionarySha256": "d892be2155bd767a47027381aecabead3043e69e12daa16ffed76d6e646f33ae",
   "files": {
     "main.js": {
       "originalSha256": "4c96b4bb1d2667b65d2a8570a7777e6ad0c412413eca683cfa85de8ff1d1ed53",
